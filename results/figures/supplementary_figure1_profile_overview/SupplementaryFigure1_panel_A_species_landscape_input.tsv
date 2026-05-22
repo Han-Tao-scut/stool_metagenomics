@@ -1,0 +1,675 @@
+species	species_label	prevalence	mean_relative_abundance	log10_mean_relative_abundance	is_ba_carrier	is_butyrate_producer	feature_set
+s__Methanobrevibacter_smithii	Methanobrevibacter smithii	0.2548076923076923	0.11021477364740523	-0.9577562465205088	FALSE	FALSE	Other species
+s__Methanosphaera_stadtmanae	Methanosphaera stadtmanae	0.014423076923076924	3.687707029812293e-4	-3.4320675010665678	FALSE	FALSE	Other species
+s__Candidatus_Methanomethylophilus_alvus	Candidatus Methanomethylophilus alvus	0.014423076923076924	0.003977526683842473	-2.4002777247948885	FALSE	FALSE	Other species
+s__Candidatus_Methanomassiliicoccus_intestinalis	Candidatus Methanomassiliicoccus intestinalis	0.057692307692307696	0.021154795730585204	-1.6745706349555654	FALSE	FALSE	Other species
+s__Actinobaculum_sp_oral_taxon_183	Actinobaculum sp oral taxon 183	0.0673076923076923	0.0025408502024291497	-2.5948500470846656	FALSE	FALSE	Other species
+s__Actinomyces_graevenitzii	Actinomyces graevenitzii	0.2644230769230769	0.015603076923076923	-1.8067619174229548	FALSE	FALSE	Other species
+s__Actinomyces_hongkongensis	Actinomyces hongkongensis	0.009615384615384616	1.1002576370997424e-4	-3.954576230774085	FALSE	FALSE	Other species
+s__Actinomyces_johnsonii	Actinomyces johnsonii	0.03365384615384615	4.8006624953993377e-4	-3.317795111093131	FALSE	FALSE	Other species
+s__Actinomyces_massiliensis	Actinomyces massiliensis	0.02403846153846154	3.339160839160839e-4	-3.475063995522918	FALSE	FALSE	Other species
+s__Actinomyces_naeslundii	Actinomyces naeslundii	0.10576923076923077	0.0060666470371733535	-2.2169796906187242	FALSE	FALSE	Other species
+s__Actinomyces_odontolyticus	Actinomyces odontolyticus	0.39903846153846156	0.014491715126978284	-1.83885024432851	FALSE	FALSE	Other species
+s__Actinomyces_oris	Actinomyces oris	0.36538461538461536	0.0431305962458594	-1.3652044688667921	FALSE	FALSE	Other species
+s__Actinomyces_radicidentis	Actinomyces radicidentis	0.04326923076923077	0.02157167096061833	-1.6660960805977385	FALSE	FALSE	Other species
+s__Actinomyces_sp_HMSC035G02	Actinomyces sp HMSC035G02	0.28365384615384615	0.007343941847626058	-2.134011638315534	FALSE	FALSE	Other species
+s__Actinomyces_sp_HPA0247	Actinomyces sp HPA0247	0.3317307692307692	0.029026510857563487	-1.537190203822922	FALSE	FALSE	Other species
+s__Actinomyces_sp_ICM47	Actinomyces sp ICM47	0.23557692307692307	0.01265453073242547	-1.8977196372042187	FALSE	FALSE	Other species
+s__Actinomyces_sp_S6_Spd3	Actinomyces sp S6 Spd3	0.04326923076923077	4.815752668384247e-4	-3.3164349405102227	FALSE	FALSE	Other species
+s__Actinomyces_sp_oral_taxon_170	Actinomyces sp oral taxon 170	0.004807692307692308	1.7702245123297756e-4	-3.749525223355537	FALSE	FALSE	Other species
+s__Actinomyces_sp_oral_taxon_180	Actinomyces sp oral taxon 180	0.04326923076923077	0.001994111152005889	-2.7000329038077613	FALSE	FALSE	Other species
+s__Actinomyces_sp_oral_taxon_181	Actinomyces sp oral taxon 181	0.11057692307692307	0.001832856091277144	-2.736634747846157	FALSE	FALSE	Other species
+s__Actinomyces_sp_oral_taxon_414	Actinomyces sp oral taxon 414	0.014423076923076924	1.98675009201325e-4	-3.699676286882547	FALSE	FALSE	Other species
+s__Actinomyces_sp_oral_taxon_448	Actinomyces sp oral taxon 448	0.0673076923076923	0.0027291277143908724	-2.5638170363446418	FALSE	FALSE	Other species
+s__Actinomyces_turicensis	Actinomyces turicensis	0.08173076923076923	0.011258041958041958	-1.9484985624187128	FALSE	FALSE	Other species
+s__Actinomyces_viscosus	Actinomyces viscosus	0.0625	0.0016605741626794259	-2.779480269658438	FALSE	FALSE	Other species
+s__Actinotignum_schaalii	Actinotignum schaalii	0.004807692307692308	1.2864924549135074e-4	-3.8872300063138074	FALSE	FALSE	Other species
+s__Actinotignum_timonense	Actinotignum timonense	0.004807692307692308	5.9749723960250276e-5	-4.216455691109279	FALSE	FALSE	Other species
+s__Trueperella_bernardiae	Trueperella bernardiae	0.004807692307692308	7.892234081707766e-4	-3.1022501096978172	FALSE	FALSE	Other species
+s__Varibaculum_cambriense	Varibaculum cambriense	0.009615384615384616	1.6327935222672064e-4	-3.784417018290478	FALSE	FALSE	Other species
+s__Alloscardovia_omnicolens	Alloscardovia omnicolens	0.15865384615384615	0.05296580787633419	-1.2759961996803575	FALSE	FALSE	Other species
+s__Bifidobacterium_adolescentis	Bifidobacterium adolescentis	0.40384615384615385	4.058260938535149	0.608340074927266	FALSE	FALSE	Other species
+s__Bifidobacterium_animalis	Bifidobacterium animalis	0.10096153846153846	0.3535151748251748	-0.4515907106461098	FALSE	FALSE	Other species
+s__Bifidobacterium_bifidum	Bifidobacterium bifidum	0.24519230769230768	0.8933609201324991	-0.048972563425394265	FALSE	FALSE	Other species
+s__Bifidobacterium_breve	Bifidobacterium breve	0.20673076923076922	0.5110371807140228	-0.2915466516187621	FALSE	FALSE	Other species
+s__Bifidobacterium_catenulatum	Bifidobacterium catenulatum	0.009615384615384616	0.022255815237394186	-1.6525369794342804	FALSE	FALSE	Other species
+s__Bifidobacterium_dentium	Bifidobacterium dentium	0.5	0.4323822966507177	-0.36413109157473644	FALSE	FALSE	Other species
+s__Bifidobacterium_longum	Bifidobacterium longum	0.7259615384615384	2.7089454140596247	0.4328004142954847	FALSE	FALSE	Other species
+s__Bifidobacterium_moukalabense	Bifidobacterium moukalabense	0.004807692307692308	4.596981965403018e-5	-4.328181107336655	FALSE	FALSE	Other species
+s__Bifidobacterium_pseudocatenulatum	Bifidobacterium pseudocatenulatum	0.4230769230769231	2.815340846521899	0.4495311356152225	FALSE	FALSE	Other species
+s__Bifidobacterium_pseudolongum	Bifidobacterium pseudolongum	0.009615384615384616	0.006685241074714759	-2.1748179688246836	FALSE	FALSE	Other species
+s__Bifidobacterium_pullorum	Bifidobacterium pullorum	0.004807692307692308	3.1998527788001475e-5	-4.481505435510282	FALSE	FALSE	Other species
+s__Bifidobacterium_scardovii	Bifidobacterium scardovii	0.02403846153846154	0.022225877806404122	-1.653121538051366	FALSE	FALSE	Other species
+s__Parascardovia_denticolens	Parascardovia denticolens	0.057692307692307696	0.004924795730585204	-2.307523602021698	FALSE	FALSE	Other species
+s__Scardovia_wiggsiae	Scardovia wiggsiae	0.0625	0.005945358851674641	-2.2257488854776204	FALSE	FALSE	Other species
+s__Corynebacterium_amycolatum	Corynebacterium amycolatum	0.014423076923076924	0.002370588884799411	-2.6249605937806044	FALSE	FALSE	Other species
+s__Corynebacterium_argentoratense	Corynebacterium argentoratense	0.057692307692307696	0.0141924990798675	-1.847910526054309	FALSE	FALSE	Other species
+s__Corynebacterium_coyleae	Corynebacterium coyleae	0.004807692307692308	1.2998895841001104e-4	-3.8827653112427525	FALSE	FALSE	Other species
+s__Corynebacterium_durum	Corynebacterium durum	0.03365384615384615	4.1465955097534044e-4	-3.3812622358808855	FALSE	FALSE	Other species
+s__Corynebacterium_kroppenstedtii	Corynebacterium kroppenstedtii	0.019230769230769232	0.0021535921972764076	-2.6666349172582846	FALSE	FALSE	Other species
+s__Corynebacterium_riegelii	Corynebacterium riegelii	0.009615384615384616	0.001146198012513802	-2.940361614077806	FALSE	FALSE	Other species
+s__Corynebacterium_simulans	Corynebacterium simulans	0.004807692307692308	3.754876702245124e-5	-4.413989508246207	FALSE	FALSE	Other species
+s__Corynebacterium_striatum	Corynebacterium striatum	0.028846153846153848	0.008240890688259108	-2.083973149796955	FALSE	FALSE	Other species
+s__Corynebacterium_urealyticum	Corynebacterium urealyticum	0.004807692307692308	0.002991615752668384	-2.523949042334113	FALSE	FALSE	Other species
+s__Lawsonella_clevelandensis	Lawsonella clevelandensis	0.019230769230769232	6.172285609127715e-4	-3.2088509352800028	FALSE	FALSE	Other species
+s__Kocuria_kristinae	Kocuria kristinae	0.004807692307692308	1.9683106367316894e-4	-3.7037055139389405	FALSE	FALSE	Other species
+s__Pseudoglutamicibacter_albus	Pseudoglutamicibacter albus	0.009615384615384616	0.0011801693043798306	-2.927687847781862	FALSE	FALSE	Other species
+s__Rothia_aeria	Rothia aeria	0.019230769230769232	1.8325726904674274e-4	-3.7345753699838773	FALSE	FALSE	Other species
+s__Rothia_dentocariosa	Rothia dentocariosa	0.25961538461538464	0.018144092749355908	-1.74124080754441	FALSE	FALSE	Other species
+s__Rothia_mucilaginosa	Rothia mucilaginosa	0.4567307692307692	0.02907134339344866	-1.5365199602548387	FALSE	FALSE	Other species
+s__Propionibacterium_acidifaciens	Propionibacterium acidifaciens	0.052884615384615384	0.003866912035333088	-2.4125234112704845	FALSE	FALSE	Other species
+s__Atopobium_parvulum	Atopobium parvulum	0.07211538461538461	0.004190025763709975	-2.3776796693969637	FALSE	FALSE	Other species
+s__Atopobium_rimae	Atopobium rimae	0.028846153846153848	0.0012089768126610232	-2.9172229521875632	FALSE	FALSE	Other species
+s__Atopobium_sp_oral_taxon_199	Atopobium sp oral taxon 199	0.004807692307692308	8.515642252484357e-5	-4.064712342555662	FALSE	FALSE	Other species
+s__Olsenella_profusa	Olsenella profusa	0.028846153846153848	0.0025917519322782483	-2.5862390334028063	FALSE	FALSE	Other species
+s__Olsenella_scatoligenes	Olsenella scatoligenes	0.004807692307692308	7.429517850570483e-5	-4.123232832768862	FALSE	FALSE	Other species
+s__Olsenella_sp_KH3B4	Olsenella sp KH3B4	0.004807692307692308	2.453441295546559e-5	-4.592874122266346	FALSE	FALSE	Other species
+s__Olsenella_uli	Olsenella uli	0.009615384615384616	3.31509017298491e-4	-3.478196572586817	FALSE	FALSE	Other species
+s__Collinsella_aerofaciens	Collinsella aerofaciens	0.7740384615384616	1.6155044423997056	0.2083084254302206	FALSE	FALSE	Other species
+s__Collinsella_intestinalis	Collinsella intestinalis	0.02403846153846154	0.011952528524107471	-1.922503877782622	FALSE	FALSE	Other species
+s__Collinsella_sp_An307	Collinsella sp An307	0.004807692307692308	5.828119249171881e-4	-3.2337270383770567	FALSE	FALSE	Other species
+s__Collinsella_sp_CAG_289	Collinsella sp CAG 289	0.125	0.041620574162679426	-1.3806814984339302	FALSE	FALSE	Other species
+s__Collinsella_stercoris	Collinsella stercoris	0.014423076923076924	0.0027070003680529993	-2.567351280960536	FALSE	FALSE	Other species
+s__Collinsella_tanakaei	Collinsella tanakaei	0.028846153846153848	0.06302141700404858	-1.2005049449990208	FALSE	FALSE	Other species
+s__Collinsella_massiliensis	Collinsella massiliensis	0.004807692307692308	1.6678321678321678e-4	-3.7752514834535322	FALSE	FALSE	Other species
+s__Senegalimassilia_anaerobia	Senegalimassilia anaerobia	0.21153846153846154	0.021428796466691203	-1.6689819537277775	FALSE	FALSE	Other species
+s__Adlercreutzia_equolifaciens	Adlercreutzia equolifaciens	0.019230769230769232	0.0013662716231137284	-2.86414519962294	FALSE	FALSE	Other species
+s__Asaccharobacter_celatus	Asaccharobacter celatus	0.3942307692307692	0.03191416635995584	-1.496002887439016	FALSE	FALSE	Other species
+s__Cryptobacterium_curtum	Cryptobacterium curtum	0.009615384615384616	9.198748619801251e-5	-4.031575492745209	FALSE	FALSE	Other species
+s__Cryptobacterium_sp_CAG_338	Cryptobacterium sp CAG 338	0.0673076923076923	0.010960563121089437	-1.9601275109557583	FALSE	FALSE	Other species
+s__Eggerthella_lenta	Eggerthella lenta	0.8221153846153846	0.6153395472948104	-0.21088446653686999	TRUE	FALSE	Candidate BA carrier
+s__Eggerthella_sinensis	Eggerthella sinensis	0.019230769230769232	0.003766223776223776	-2.4239785815772787	FALSE	FALSE	Other species
+s__Eggerthella_sp_CAG_1427	Eggerthella sp CAG 1427	0.009615384615384616	5.552889216047111e-4	-3.2546995888706944	FALSE	FALSE	Other species
+s__Eggerthella_sp_CAG_209	Eggerthella sp CAG 209	0.1346153846153846	0.01535126978284873	-1.8138274064218132	FALSE	FALSE	Other species
+s__Eggerthella_sp_CAG_298	Eggerthella sp CAG 298	0.2403846153846154	0.019565093853514907	-1.708495867606583	FALSE	FALSE	Other species
+s__Eggerthella_sp_CAG_368	Eggerthella sp CAG 368	0.028846153846153848	0.00786203901361796	-2.104409569512808	FALSE	FALSE	Other species
+s__Eggerthella_sp_YY7918	Eggerthella sp YY7918	0.028846153846153848	0.0017617040853882958	-2.7538205889312786	FALSE	FALSE	Other species
+s__Enteroscipio_rubneri	Enteroscipio rubneri	0.02403846153846154	7.881266102318734e-4	-3.1028533114753247	FALSE	FALSE	Other species
+s__Gordonibacter_pamelaeae	Gordonibacter pamelaeae	0.41346153846153844	0.03348259109311741	-1.4751679703833984	FALSE	FALSE	Other species
+s__Gordonibacter_sp_An232A	Gordonibacter sp An232A	0.009615384615384616	3.154324622745675e-4	-3.499718969347764	FALSE	FALSE	Other species
+s__Gordonibacter_urolithinfaciens	Gordonibacter urolithinfaciens	0.125	0.004970909090909091	-2.303476820834392	FALSE	FALSE	Other species
+s__Paraeggerthella_hongkongensis	Paraeggerthella hongkongensis	0.014423076923076924	0.003728387927861612	-2.428362439334574	FALSE	FALSE	Other species
+s__Slackia_isoflavoniconvertens	Slackia isoflavoniconvertens	0.1971153846153846	0.006463853514906147	-2.189441311214938	FALSE	FALSE	Other species
+s__Slackia_piriformis	Slackia piriformis	0.04326923076923077	0.005580953257269047	-2.253213804571701	FALSE	FALSE	Other species
+s__Bacteroides_caccae	Bacteroides caccae	0.5769230769230769	0.5907610673536989	-0.2285873983767679	FALSE	FALSE	Other species
+s__Bacteroides_cellulosilyticus	Bacteroides cellulosilyticus	0.4326923076923077	0.28664283400809715	-0.5426573958919584	FALSE	FALSE	Other species
+s__Bacteroides_clarus	Bacteroides clarus	0.08653846153846154	0.04042138019874862	-1.3933781174226996	FALSE	FALSE	Other species
+s__Bacteroides_coprocola	Bacteroides coprocola	0.15384615384615385	0.15920007729112992	-0.7980539977791905	FALSE	FALSE	Other species
+s__Bacteroides_coprophilus	Bacteroides coprophilus	0.057692307692307696	0.04109972396025027	-1.3861505282657136	FALSE	FALSE	Other species
+s__Bacteroides_dorei	Bacteroides dorei	0.5576923076923077	1.713366039749724	0.2338504080693798	FALSE	FALSE	Other species
+s__Bacteroides_eggerthii	Bacteroides eggerthii	0.16826923076923078	0.11644856091277143	-0.9338621446863632	FALSE	FALSE	Other species
+s__Bacteroides_faecichinchillae	Bacteroides faecichinchillae	0.004807692307692308	1.0242914979757085e-4	-3.985357045264156	FALSE	FALSE	Other species
+s__Bacteroides_faecis	Bacteroides faecis	0.028846153846153848	0.022409407434670594	-1.6495502476585724	FALSE	FALSE	Other species
+s__Bacteroides_finegoldii	Bacteroides finegoldii	0.18269230769230768	0.10353498711814502	-0.9849086715563956	FALSE	FALSE	Other species
+s__Bacteroides_fluxus	Bacteroides fluxus	0.014423076923076924	0.027864033860875968	-1.5549404248639214	FALSE	FALSE	Other species
+s__Bacteroides_fragilis	Bacteroides fragilis	0.4519230769230769	0.7324822156790578	-0.13520232240249727	FALSE	FALSE	Other species
+s__Bacteroides_galacturonicus	Bacteroides galacturonicus	0.038461538461538464	0.0019130695620169305	-2.718042282937892	FALSE	FALSE	Other species
+s__Bacteroides_intestinalis	Bacteroides intestinalis	0.2932692307692308	0.22876229297018771	-0.640613660558271	FALSE	FALSE	Other species
+s__Bacteroides_massiliensis	Bacteroides massiliensis	0.22596153846153846	0.11299058152373942	-0.9469539125695186	FALSE	FALSE	Other species
+s__Bacteroides_nordii	Bacteroides nordii	0.09615384615384616	0.004413128450496871	-2.3551550330841264	FALSE	FALSE	Other species
+s__Bacteroides_oleiciplenus	Bacteroides oleiciplenus	0.02403846153846154	0.0062447294810452705	-2.2044168301336047	FALSE	FALSE	Other species
+s__Bacteroides_ovatus	Bacteroides ovatus	0.75	0.9590748803827751	-0.018147030860784286	FALSE	FALSE	Other species
+s__Bacteroides_plebeius	Bacteroides plebeius	0.19230769230769232	0.5234536253220463	-0.28112095835250517	FALSE	FALSE	Other species
+s__Bacteroides_pyogenes	Bacteroides pyogenes	0.004807692307692308	0.002965587044534413	-2.527742904226453	FALSE	FALSE	Other species
+s__Bacteroides_salyersiae	Bacteroides salyersiae	0.24519230769230768	0.11088670960618328	-0.95511658681754	FALSE	FALSE	Other species
+s__Bacteroides_sartorii	Bacteroides sartorii	0.004807692307692308	0.0029001803459698197	-2.537425273325887	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_1076	Bacteroides sp CAG 1076	0.004807692307692308	0.00922663967611336	-2.0349093722925673	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_144	Bacteroides sp CAG 144	0.10576923076923077	0.05112736474052264	-1.2913380972700292	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_530	Bacteroides sp CAG 530	0.009615384615384616	0.0016701693043798308	-2.776979549967005	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_633	Bacteroides sp CAG 633	0.004807692307692308	4.024291497975708e-4	-3.3942327250155127	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_709	Bacteroides sp CAG 709	0.009615384615384616	3.712697828487302e-4	-3.429142214049252	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_754	Bacteroides sp CAG 754	0.014423076923076924	0.0011976223776223776	-2.9213176185240686	FALSE	FALSE	Other species
+s__Bacteroides_sp_CAG_770	Bacteroides sp CAG 770	0.004807692307692308	3.087449392712551e-4	-3.508995780559721	FALSE	FALSE	Other species
+s__Bacteroides_sp_D2	Bacteroides sp D2	0.09134615384615384	0.0060359624585940375	-2.2191815248382856	FALSE	FALSE	Other species
+s__Bacteroides_stercorirosoris	Bacteroides stercorirosoris	0.009615384615384616	0.001169308060360692	-2.9316998038054978	FALSE	FALSE	Other species
+s__Bacteroides_stercoris	Bacteroides stercoris	0.4567307692307692	1.1289522524843578	0.052675959100862285	FALSE	FALSE	Other species
+s__Bacteroides_thetaiotaomicron	Bacteroides thetaiotaomicron	0.8894230769230769	0.9273167611336033	-0.03277142199375433	FALSE	FALSE	Other species
+s__Bacteroides_uniformis	Bacteroides uniformis	0.9519230769230769	4.7241508281192495	0.6743238468277587	FALSE	FALSE	Other species
+s__Bacteroides_vulgatus	Bacteroides vulgatus	0.7355769230769231	2.9804670187707027	0.4742844660930502	FALSE	FALSE	Other species
+s__Bacteroides_xylanisolvens	Bacteroides xylanisolvens	0.5913461538461539	0.2514618954729481	-0.5995260880639717	FALSE	FALSE	Other species
+s__Barnesiella_intestinihominis	Barnesiella intestinihominis	0.5192307692307693	0.6292236878910563	-0.2011942459907161	FALSE	FALSE	Other species
+s__Barnesiella_sp_An22	Barnesiella sp An22	0.004807692307692308	3.7056312108943684e-4	-3.429967397752041	FALSE	FALSE	Other species
+s__Coprobacter_fastidiosus	Coprobacter fastidiosus	0.16826923076923078	0.05054124033860876	-1.2963455114241933	FALSE	FALSE	Other species
+s__Coprobacter_secundus	Coprobacter secundus	0.0625	0.004354641148325358	-2.360947908007608	FALSE	FALSE	Other species
+s__Butyricimonas_sp	Butyricimonas sp	0.10096153846153846	0.0026934523371365477	-2.5695294943472913	FALSE	FALSE	Other species
+s__Butyricimonas_synergistica	Butyricimonas synergistica	0.3125	0.013987942583732057	-1.8542151123420734	FALSE	FALSE	Other species
+s__Butyricimonas_virosa	Butyricimonas virosa	0.41346153846153844	0.05030718439455281	-1.2983613559331535	FALSE	FALSE	Other species
+s__Odoribacter_laneus	Odoribacter laneus	0.11057692307692307	0.08502161207213839	-1.070465556730809	TRUE	FALSE	Candidate BA carrier
+s__Odoribacter_sp_CAG_788	Odoribacter sp CAG 788	0.004807692307692308	0.03324616120721384	-1.4782454308022266	TRUE	FALSE	Candidate BA carrier
+s__Odoribacter_splanchnicus	Odoribacter splanchnicus	0.7644230769230769	0.2935187707029812	-0.532362640521899	TRUE	FALSE	Candidate BA carrier
+s__Porphyromonas_asaccharolytica	Porphyromonas asaccharolytica	0.038461538461538464	0.004744457121825543	-2.3237219463717205	FALSE	FALSE	Other species
+s__Porphyromonas_sp_31_2	Porphyromonas sp 31 2	0.04807692307692308	0.020031803459698197	-1.6982582697837718	FALSE	FALSE	Other species
+s__Porphyromonas_sp_HMSC077F02	Porphyromonas sp HMSC077F02	0.004807692307692308	2.958262789841737e-4	-3.527497652205022	FALSE	FALSE	Other species
+s__Porphyromonas_uenonis	Porphyromonas uenonis	0.009615384615384616	2.425138019874862e-4	-3.6134764186089674	FALSE	FALSE	Other species
+s__Sanguibacteroides_justesenii	Sanguibacteroides justesenii	0.02403846153846154	0.0028920022083179977	-2.53865123484149	FALSE	FALSE	Other species
+s__Paraprevotella_clara	Paraprevotella clara	0.13942307692307693	0.039224655870445345	-1.4064297860830548	FALSE	FALSE	Other species
+s__Paraprevotella_xylaniphila	Paraprevotella xylaniphila	0.1201923076923077	0.017517857931542143	-1.7564942092521834	FALSE	FALSE	Other species
+s__Prevotella_bivia	Prevotella bivia	0.009615384615384616	8.041405962458594e-4	-3.0941282751076837	FALSE	FALSE	Other species
+s__Prevotella_buccae	Prevotella buccae	0.009615384615384616	0.022670073610599924	-1.6445279129516073	FALSE	FALSE	Other species
+s__Prevotella_copri	Prevotella copri	0.20673076923076922	1.903969046742731	0.2796601117812961	FALSE	FALSE	Other species
+s__Prevotella_denticola	Prevotella denticola	0.004807692307692308	2.5214206845785794e-4	-3.596635675541406	FALSE	FALSE	Other species
+s__Prevotella_disiens	Prevotella disiens	0.004807692307692308	5.764446080235554e-5	-4.23177300241595	FALSE	FALSE	Other species
+s__Prevotella_oralis	Prevotella oralis	0.004807692307692308	1.3467795362532206e-4	-3.867490715322714	FALSE	FALSE	Other species
+s__Prevotella_sp_109	Prevotella sp 109	0.04326923076923077	0.08336655134339345	-1.0790029543344364	FALSE	FALSE	Other species
+s__Prevotella_sp_885	Prevotella sp 885	0.004807692307692308	0.009034055944055944	-2.0440691539918627	FALSE	FALSE	Other species
+s__Prevotella_sp_AM42_24	Prevotella sp AM42 24	0.019230769230769232	0.013598663967611335	-1.8664718224250099	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_1031	Prevotella sp CAG 1031	0.004807692307692308	3.4644828855355167e-4	-3.459109823209107	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_1058	Prevotella sp CAG 1058	0.004807692307692308	0.001378075082811925	-2.86041208831057	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_1092	Prevotella sp CAG 1092	0.019230769230769232	0.04289052999631947	-1.3676284616390453	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_1185	Prevotella sp CAG 1185	0.028846153846153848	3.8974236290025764e-4	-3.4081095015562193	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_279	Prevotella sp CAG 279	0.09615384615384616	0.10424504232609495	-0.9819404239183731	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_386	Prevotella sp CAG 386	0.057692307692307696	0.13354914979757085	-0.8743556205125302	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_485	Prevotella sp CAG 485	0.004807692307692308	0.0025792234081707765	-2.5883426891006396	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_487	Prevotella sp CAG 487	0.02403846153846154	0.018293724696356276	-1.7376741215013922	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_520	Prevotella sp CAG 520	0.038461538461538464	0.042409385351490615	-1.3725277814128287	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_5226	Prevotella sp CAG 5226	0.02403846153846154	0.016825495031284506	-1.7740063383971862	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_604	Prevotella sp CAG 604	0.014423076923076924	0.005843364004416636	-2.2332627427400635	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_732	Prevotella sp CAG 732	0.004807692307692308	0.0057764961354435035	-2.238260336347533	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_873	Prevotella sp CAG 873	0.004807692307692308	0.037922285609127714	-1.4210940431668029	FALSE	FALSE	Other species
+s__Prevotella_sp_CAG_891	Prevotella sp CAG 891	0.009615384615384616	0.010196054471843945	-1.9915252607249274	FALSE	FALSE	Other species
+s__Prevotella_stercorea	Prevotella stercorea	0.07211538461538461	0.1174183989694516	-0.9302601469605581	FALSE	FALSE	Other species
+s__Alistipes_finegoldii	Alistipes finegoldii	0.7403846153846154	1.9554495436142805	0.2912468364441072	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_indistinctus	Alistipes indistinctus	0.38461538461538464	0.06929988222304012	-1.159261236641305	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_inops	Alistipes inops	0.14423076923076922	0.08601856827383143	-1.0654027414699438	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_obesi	Alistipes obesi	0.49038461538461536	0.12689471107839528	-0.8965530562856233	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_onderdonkii	Alistipes onderdonkii	0.23076923076923078	0.25376951785057045	-0.5955588340874163	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_putredinis	Alistipes putredinis	0.7596153846153846	2.6148803606919397	0.41745198935409167	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_shahii	Alistipes shahii	0.6394230769230769	0.11647838792786161	-0.9337509201417062	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_sp_58_9_plus	Alistipes sp 58 9 plus	0.028846153846153848	0.009776201693043798	-2.0097854256996706	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_sp_An66	Alistipes sp An66	0.004807692307692308	9.984578579315421e-4	-3.0002355131553036	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_sp_CAG_268	Alistipes sp CAG 268	0.04326923076923077	0.3297043025395657	-0.4818740681884962	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_sp_CAG_435	Alistipes sp CAG 435	0.019230769230769232	0.020896271623113728	-1.6799104122801054	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_sp_CAG_514	Alistipes sp CAG 514	0.038461538461538464	0.09785847626058153	-1.0093971128939638	TRUE	FALSE	Candidate BA carrier
+s__Alistipes_timonensis	Alistipes timonensis	0.03365384615384615	0.0019519322782480676	-2.709312816462841	TRUE	FALSE	Candidate BA carrier
+s__Rikenella_microfusus	Rikenella microfusus	0.009615384615384616	0.040474810452705186	-1.3928044465495397	FALSE	FALSE	Other species
+s__Parabacteroides_distasonis	Parabacteroides distasonis	0.8365384615384616	1.871473102686787	0.27218382175872696	TRUE	FALSE	Candidate BA carrier
+s__Parabacteroides_goldsteinii	Parabacteroides goldsteinii	0.5	0.27029995215311003	-0.5681524244673372	TRUE	FALSE	Candidate BA carrier
+s__Parabacteroides_gordonii	Parabacteroides gordonii	0.07211538461538461	0.00799859035701141	-2.096932251788621	TRUE	FALSE	Candidate BA carrier
+s__Parabacteroides_johnsonii	Parabacteroides johnsonii	0.1778846153846154	0.29652605079131394	-0.5279356818156573	TRUE	FALSE	Candidate BA carrier
+s__Parabacteroides_merdae	Parabacteroides merdae	0.8076923076923077	1.2443494847258005	0.09494272130664524	TRUE	FALSE	Candidate BA carrier
+s__Parabacteroides_sp_CAG_409	Parabacteroides sp CAG 409	0.019230769230769232	0.009956558704453443	-2.001847124542532	TRUE	FALSE	Candidate BA carrier
+s__Candidatus_Gastranaerophilales_bacterium	Candidatus Gastranaerophilales bacterium	0.028846153846153848	0.0014693117408906883	-2.83259057477908	FALSE	FALSE	Other species
+s__Candidatus_Gastranaerophilales_bacterium_HUM_10	Candidatus Gastranaerophilales bacterium HUM 10	0.028846153846153848	0.003055196908354803	-2.5148186679441875	FALSE	FALSE	Other species
+s__Candidatus_Gastranaerophilales_bacterium_HUM_11	Candidatus Gastranaerophilales bacterium HUM 11	0.028846153846153848	6.270150901729849e-4	-3.2020299207530556	FALSE	FALSE	Other species
+s__Candidatus_Gastranaerophilales_bacterium_HUM_18	Candidatus Gastranaerophilales bacterium HUM 18	0.10576923076923077	0.6754025322046375	-0.1704366724347326	FALSE	FALSE	Other species
+s__Candidatus_Gastranaerophilales_bacterium_HUM_21	Candidatus Gastranaerophilales bacterium HUM 21	0.04326923076923077	0.0029314317261685684	-2.532772090480436	FALSE	FALSE	Other species
+s__Candidatus_Gastranaerophilales_bacterium_HUM_4	Candidatus Gastranaerophilales bacterium HUM 4	0.004807692307692308	1.8917556128082442e-4	-3.720845293301916	FALSE	FALSE	Other species
+s__Candidatus_Melainabacteria_bacterium_35_41	Candidatus Melainabacteria bacterium 35 41	0.02403846153846154	0.004384777327935223	-2.357953421838591	FALSE	FALSE	Other species
+s__Candidatus_Saccharibacteria_oral_taxon_TM7x	Candidatus Saccharibacteria oral taxon TM7x	0.004807692307692308	2.9558336400441663e-5	-4.514870292497336	FALSE	FALSE	Other species
+s__Bacillus_subtilis_group	Bacillus subtilis group	0.004807692307692308	3.6591829223408176e-5	-4.424906540944775	FALSE	FALSE	Other species
+s__Gemella_haemolysans	Gemella haemolysans	0.004807692307692308	7.663967611336032e-5	-4.10991628501054	FALSE	FALSE	Other species
+s__Gemella_morbillorum	Gemella morbillorum	0.004807692307692308	4.4788369525211634e-4	-3.3478661691375216	FALSE	FALSE	Other species
+s__Gemella_sanguinis	Gemella sanguinis	0.052884615384615384	6.469598822230401e-4	-3.188451882198095	FALSE	FALSE	Other species
+s__Staphylococcus_argenteus	Staphylococcus argenteus	0.009615384615384616	2.912219359587781e-4	-3.5342871863884473	FALSE	FALSE	Other species
+s__Staphylococcus_aureus	Staphylococcus aureus	0.038461538461538464	0.010252495399337504	-1.9891280591089555	FALSE	FALSE	Other species
+s__Staphylococcus_epidermidis	Staphylococcus epidermidis	0.014423076923076924	0.009036856827383142	-2.0439345427979085	FALSE	FALSE	Other species
+s__Abiotrophia_defectiva	Abiotrophia defectiva	0.004807692307692308	3.113728376886272e-5	-4.492990832427828	FALSE	FALSE	Other species
+s__Facklamia_ignava	Facklamia ignava	0.004807692307692308	5.364961354435039e-4	-3.2696246539455567	FALSE	FALSE	Other species
+s__Globicatella_sanguinis	Globicatella sanguinis	0.004807692307692308	1.4161575266838423e-4	-3.845832501699358	FALSE	FALSE	Other species
+s__Granulicatella_adiacens	Granulicatella adiacens	0.004807692307692308	3.0036805299963197e-5	-4.508122988187088	FALSE	FALSE	Other species
+s__Granulicatella_elegans	Granulicatella elegans	0.004807692307692308	6.228560912771439e-5	-4.198695035432359	FALSE	FALSE	Other species
+s__Enterococcus_avium	Enterococcus avium	0.057692307692307696	0.0072509201324990795	-2.139546987561352	FALSE	FALSE	Other species
+s__Enterococcus_casseliflavus	Enterococcus casseliflavus	0.08173076923076923	0.02474981229297019	-1.6064105434550284	FALSE	FALSE	Other species
+s__Enterococcus_dispar	Enterococcus dispar	0.004807692307692308	0.0015625726904674273	-2.8058819236087316	FALSE	FALSE	Other species
+s__Enterococcus_faecalis	Enterococcus faecalis	0.09134615384615384	0.0662717997791682	-1.178664681695628	FALSE	FALSE	Other species
+s__Enterococcus_faecium	Enterococcus faecium	0.09134615384615384	0.24755103422892896	-0.6063335005554059	FALSE	FALSE	Other species
+s__Enterococcus_gallinarum	Enterococcus gallinarum	0.02403846153846154	0.011186595509753405	-1.9512632440396684	FALSE	FALSE	Other species
+s__Enterococcus_hirae	Enterococcus hirae	0.004807692307692308	0.0016016157526683842	-2.795170592742287	FALSE	FALSE	Other species
+s__Enterococcus_mundtii	Enterococcus mundtii	0.004807692307692308	1.1506072874493927e-4	-3.9353147068292844	FALSE	FALSE	Other species
+s__Enterococcus_raffinosus	Enterococcus raffinosus	0.009615384615384616	0.00140993006993007	-2.8504945106936317	FALSE	FALSE	Other species
+s__Enterococcus_thailandicus	Enterococcus thailandicus	0.004807692307692308	0.009957118145012881	-2.0018227254774317	FALSE	FALSE	Other species
+s__Lactobacillus_alimentarius	Lactobacillus alimentarius	0.004807692307692308	4.57165991902834e-4	-3.3389771501467775	FALSE	FALSE	Other species
+s__Lactobacillus_amylovorus	Lactobacillus amylovorus	0.004807692307692308	4.9988958410011045e-5	-4.292523859603518	FALSE	FALSE	Other species
+s__Lactobacillus_antri	Lactobacillus antri	0.019230769230769232	0.0014441663599558338	-2.8400821563315204	FALSE	FALSE	Other species
+s__Lactobacillus_brevis	Lactobacillus brevis	0.009615384615384616	0.0033836142804563856	-2.470490817500038	FALSE	FALSE	Other species
+s__Lactobacillus_casei_group	Lactobacillus casei group	0.3076923076923077	0.20388536989326464	-0.6906118064827798	FALSE	FALSE	Other species
+s__Lactobacillus_crispatus	Lactobacillus crispatus	0.125	0.0950623923444976	-1.0219866919326055	FALSE	FALSE	Other species
+s__Lactobacillus_curvatus	Lactobacillus curvatus	0.019230769230769232	0.0015305778432094222	-2.8148609250623284	FALSE	FALSE	Other species
+s__Lactobacillus_delbrueckii	Lactobacillus delbrueckii	0.1201923076923077	0.06278269046742731	-1.2021531597647903	FALSE	FALSE	Other species
+s__Lactobacillus_equicursoris	Lactobacillus equicursoris	0.004807692307692308	1.4788369525211632e-4	-3.82715286067466	FALSE	FALSE	Other species
+s__Lactobacillus_fermentum	Lactobacillus fermentum	0.3557692307692308	0.2740742068457858	-0.5621302494552882	FALSE	FALSE	Other species
+s__Lactobacillus_fructivorans	Lactobacillus fructivorans	0.004807692307692308	5.49032020610968e-4	-3.2596120269241986	FALSE	FALSE	Other species
+s__Lactobacillus_gasseri	Lactobacillus gasseri	0.09615384615384616	0.0234315973500184	-1.6301795700346324	FALSE	FALSE	Other species
+s__Lactobacillus_mucosae	Lactobacillus mucosae	0.10096153846153846	0.12145086860507913	-0.9155957989433973	FALSE	FALSE	Other species
+s__Lactobacillus_oris	Lactobacillus oris	0.09134615384615384	0.018276297386823702	-1.7380880217730301	FALSE	FALSE	Other species
+s__Lactobacillus_panis	Lactobacillus panis	0.004807692307692308	7.802723592197277e-5	-4.102223207796669	FALSE	FALSE	Other species
+s__Lactobacillus_paragasseri	Lactobacillus paragasseri	0.12980769230769232	0.006404869341185131	-2.1934219237710115	FALSE	FALSE	Other species
+s__Lactobacillus_plantarum	Lactobacillus plantarum	0.038461538461538464	0.006028237026131763	-2.2197376424710793	FALSE	FALSE	Other species
+s__Lactobacillus_reuteri	Lactobacillus reuteri	0.014423076923076924	0.014834751564225248	-1.8286904478690047	FALSE	FALSE	Other species
+s__Lactobacillus_rhamnosus	Lactobacillus rhamnosus	0.014423076923076924	0.05962628266470372	-1.2245549818770438	FALSE	FALSE	Other species
+s__Lactobacillus_rogosae	Lactobacillus rogosae	0.009615384615384616	4.299779168200221e-4	-3.3655449823889505	FALSE	FALSE	Other species
+s__Lactobacillus_sakei	Lactobacillus sakei	0.04326923076923077	0.008873871917556128	-2.05183790597991	FALSE	FALSE	Other species
+s__Lactobacillus_salivarius	Lactobacillus salivarius	0.32211538461538464	0.6208244755244755	-0.207030470144363	FALSE	FALSE	Other species
+s__Lactobacillus_ultunensis	Lactobacillus ultunensis	0.014423076923076924	0.0019542252484357745	-2.708803203220716	FALSE	FALSE	Other species
+s__Lactobacillus_vaginalis	Lactobacillus vaginalis	0.052884615384615384	0.01220987854251012	-1.9132530885171748	FALSE	FALSE	Other species
+s__Pediococcus_inopinatus	Pediococcus inopinatus	0.004807692307692308	2.1018034596981966e-4	-3.675346502966054	FALSE	FALSE	Other species
+s__Pediococcus_pentosaceus	Pediococcus pentosaceus	0.004807692307692308	0.005468218623481781	-2.2620747160340193	FALSE	FALSE	Other species
+s__Leuconostoc_citreum	Leuconostoc citreum	0.009615384615384616	1.8835112256164889e-4	-3.7227321158355524	FALSE	FALSE	Other species
+s__Leuconostoc_garlicum	Leuconostoc garlicum	0.014423076923076924	6.778137651821863e-4	-3.1682493595157464	FALSE	FALSE	Other species
+s__Leuconostoc_gelidum	Leuconostoc gelidum	0.004807692307692308	4.101803459698197e-4	-3.3859676523806037	FALSE	FALSE	Other species
+s__Leuconostoc_lactis	Leuconostoc lactis	0.028846153846153848	0.001977302171512698	-2.703707372295102	FALSE	FALSE	Other species
+s__Leuconostoc_mesenteroides	Leuconostoc mesenteroides	0.028846153846153848	0.0013945748987854252	-2.8552468505000914	FALSE	FALSE	Other species
+s__Leuconostoc_pseudomesenteroides	Leuconostoc pseudomesenteroides	0.004807692307692308	3.501288185498712e-5	-4.443542123737298	FALSE	FALSE	Other species
+s__Weissella_cibaria	Weissella cibaria	0.04807692307692308	0.017710463746779537	-1.7517455454795896	FALSE	FALSE	Other species
+s__Weissella_confusa	Weissella confusa	0.014423076923076924	0.01328987118145013	-1.8764465512697317	FALSE	FALSE	Other species
+s__Lactococcus_garvieae	Lactococcus garvieae	0.009615384615384616	0.004993279352226721	-2.301527169285934	FALSE	FALSE	Other species
+s__Lactococcus_lactis	Lactococcus lactis	0.08173076923076923	0.005528041958041958	-2.257350114333835	FALSE	FALSE	Other species
+s__Lactococcus_piscium	Lactococcus piscium	0.004807692307692308	3.893632683106367e-5	-4.39863188213831	FALSE	FALSE	Other species
+s__Streptococcus_agalactiae	Streptococcus agalactiae	0.038461538461538464	0.006703356643356643	-2.173642891137621	FALSE	FALSE	Other species
+s__Streptococcus_anginosus_group	Streptococcus anginosus group	0.39903846153846156	0.13214372469635627	-0.8789501695053472	FALSE	FALSE	Other species
+s__Streptococcus_australis	Streptococcus australis	0.1346153846153846	0.012037202797202797	-1.9194383447656511	FALSE	FALSE	Other species
+s__Streptococcus_cristatus	Streptococcus cristatus	0.07692307692307693	0.0025975266838424733	-2.5852728191197283	FALSE	FALSE	Other species
+s__Streptococcus_downei	Streptococcus downei	0.038461538461538464	0.010015844681634155	-1.999269060221393	FALSE	FALSE	Other species
+s__Streptococcus_gallolyticus	Streptococcus gallolyticus	0.004807692307692308	3.784578579315421e-4	-3.4208364492389904	FALSE	FALSE	Other species
+s__Streptococcus_gordonii	Streptococcus gordonii	0.3701923076923077	0.08027972396025028	-1.0953887197604844	FALSE	FALSE	Other species
+s__Streptococcus_infantarius	Streptococcus infantarius	0.004807692307692308	0.013734534412955466	-1.8621544386764366	FALSE	FALSE	Other species
+s__Streptococcus_infantis	Streptococcus infantis	0.09134615384615384	0.0073143356643356645	-2.1357657414697426	FALSE	FALSE	Other species
+s__Streptococcus_lutetiensis	Streptococcus lutetiensis	0.052884615384615384	0.373672940743467	-0.4275071879034571	FALSE	FALSE	Other species
+s__Streptococcus_macedonicus	Streptococcus macedonicus	0.009615384615384616	0.008520169304379831	-2.0695008057502418	FALSE	FALSE	Other species
+s__Streptococcus_milleri	Streptococcus milleri	0.009615384615384616	1.187338976812661e-4	-3.921782879737073	FALSE	FALSE	Other species
+s__Streptococcus_mitis	Streptococcus mitis	0.25961538461538464	0.029502561648877438	-1.5301255531375784	FALSE	FALSE	Other species
+s__Streptococcus_mutans	Streptococcus mutans	0.25	0.07626239234449761	-1.1176838803667222	FALSE	FALSE	Other species
+s__Streptococcus_oralis	Streptococcus oralis	0.3173076923076923	0.02729108943687891	-1.5639632141956143	FALSE	FALSE	Other species
+s__Streptococcus_parasanguinis	Streptococcus parasanguinis	0.7932692307692307	0.8108060728744939	-0.09108247150225754	FALSE	FALSE	Other species
+s__Streptococcus_pasteurianus	Streptococcus pasteurianus	0.04326923076923077	0.0701243982333456	-1.15412465942486	FALSE	FALSE	Other species
+s__Streptococcus_pseudopneumoniae	Streptococcus pseudopneumoniae	0.004807692307692308	2.3663967611336033e-4	-3.624081048208649	FALSE	FALSE	Other species
+s__Streptococcus_salivarius	Streptococcus salivarius	0.8509615384615384	4.3090624953993375	0.6343828936006419	FALSE	FALSE	Other species
+s__Streptococcus_sanguinis	Streptococcus sanguinis	0.10096153846153846	0.004058811188811189	-2.3914941638524088	FALSE	FALSE	Other species
+s__Streptococcus_sinensis	Streptococcus sinensis	0.004807692307692308	5.0802355539197644e-5	-4.28565049171391	FALSE	FALSE	Other species
+s__Streptococcus_sobrinus	Streptococcus sobrinus	0.0625	0.0197911004784689	-1.703508112928484	FALSE	FALSE	Other species
+s__Streptococcus_sp_A12	Streptococcus sp A12	0.10576923076923077	0.005356551343393448	-2.2710336582617545	FALSE	FALSE	Other species
+s__Streptococcus_sp_F0442	Streptococcus sp F0442	0.0673076923076923	0.006952955465587045	-2.1577680949457907	FALSE	FALSE	Other species
+s__Streptococcus_sp_HPH0090	Streptococcus sp HPH0090	0.052884615384615384	0.001201553183658447	-2.919895707587282	FALSE	FALSE	Other species
+s__Streptococcus_thermophilus	Streptococcus thermophilus	0.375	0.22861995215311004	-0.6408839708457861	FALSE	FALSE	Other species
+s__Streptococcus_vestibularis	Streptococcus vestibularis	0.38461538461538464	0.09082801619433198	-1.0417753898046467	FALSE	FALSE	Other species
+s__Catabacter_hongkongensis	Catabacter hongkongensis	0.14903846153846154	0.00890516010305484	-2.0503095019682953	FALSE	FALSE	Other species
+s__Christensenella_minuta	Christensenella minuta	0.16826923076923078	0.010663441295546559	-1.9720618920773731	FALSE	FALSE	Other species
+s__Butyricicoccus_pullicaecorum	Butyricicoccus pullicaecorum	0.028846153846153848	0.012255101214574899	-1.9116476611620374	FALSE	FALSE	Other species
+s__Butyribacterium_methylotrophicum	Butyribacterium methylotrophicum	0.04807692307692308	7.210857563489143e-4	-3.1414112216859325	FALSE	FALSE	Other species
+s__Clostridium_butyricum	Clostridium butyricum	0.009615384615384616	5.485425101214575e-4	-3.2599987068854577	FALSE	FALSE	Other species
+s__Clostridium_cadaveris	Clostridium cadaveris	0.004807692307692308	0.002163673168936327	-2.6646076658890614	FALSE	FALSE	Other species
+s__Clostridium_celatum	Clostridium celatum	0.009615384615384616	4.1839896945160103e-4	-3.3773726410190603	FALSE	FALSE	Other species
+s__Clostridium_disporicum	Clostridium disporicum	0.08173076923076923	0.004704357747515642	-2.327407351648942	FALSE	FALSE	Other species
+s__Clostridium_paraputrificum	Clostridium paraputrificum	0.038461538461538464	0.0014432131026867869	-2.8403687191676967	FALSE	FALSE	Other species
+s__Clostridium_perfringens	Clostridium perfringens	0.14423076923076922	0.03366249171880751	-1.4728408391753383	FALSE	FALSE	Other species
+s__Clostridium_sp_44_14	Clostridium sp 44 14	0.038461538461538464	0.01448412219359588	-1.8390778368233138	FALSE	FALSE	Other species
+s__Clostridium_sp_AF36_4	Clostridium sp AF36 4	0.1778846153846154	0.012570213470739786	-1.900622798828745	FALSE	FALSE	Other species
+s__Clostridium_sp_AM22_11AC	Clostridium sp AM22 11AC	0.34615384615384615	0.08374925285241075	-1.0770138731001804	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_1013	Clostridium sp CAG 1013	0.009615384615384616	7.117408906882592e-5	-4.141618688775664	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_122	Clostridium sp CAG 122	0.0625	0.0050779904306220095	-2.2942226054293213	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_12237_41	Clostridium sp CAG 12237 41	0.028846153846153848	8.159146117040854e-4	-3.087823335883446	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_138	Clostridium sp CAG 138	0.3605769230769231	0.6882772580051527	-0.16223594914091208	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_169	Clostridium sp CAG 169	0.07692307692307693	0.021816617592933383	-1.6611926745878043	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_217	Clostridium sp CAG 217	0.21153846153846154	0.705868030916452	-0.15127587179058097	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_221	Clostridium sp CAG 221	0.009615384615384616	1.1399705557600295e-4	-3.939313279328692	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_226	Clostridium sp CAG 226	0.11057692307692307	0.3019918513065882	-0.5200033374231386	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_230	Clostridium sp CAG 230	0.10096153846153846	0.006780246595509754	-2.16869046250665	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_242	Clostridium sp CAG 242	0.3125	0.0775443062200957	-1.1104444846898947	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_245	Clostridium sp CAG 245	0.052884615384615384	0.0021521273463378727	-2.666930283146197	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_253	Clostridium sp CAG 253	0.004807692307692308	7.874052263525948e-4	-3.103250505437027	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_265	Clostridium sp CAG 265	0.02403846153846154	0.001012384983437615	-2.9942255354691687	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_269	Clostridium sp CAG 269	0.019230769230769232	4.1885535517114465e-4	-3.376900303103509	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_273	Clostridium sp CAG 273	0.12980769230769232	0.050685587044534415	-1.2951069507893638	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_277	Clostridium sp CAG 277	0.03365384615384615	0.014326142804563857	-1.8438404102958377	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_288	Clostridium sp CAG 288	0.014423076923076924	5.087228560912772e-4	-3.2926658921092162	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_299	Clostridium sp CAG 299	0.038461538461538464	0.01858905042326095	-1.7307194322553046	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_302	Clostridium sp CAG 302	0.1346153846153846	0.01834815973500184	-1.736383818649351	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_306	Clostridium sp CAG 306	0.04807692307692308	0.0035717077659182923	-2.447002506002872	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_349	Clostridium sp CAG 349	0.028846153846153848	0.01927357011409643	-1.7150152993552275	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_356	Clostridium sp CAG 356	0.019230769230769232	0.0011820132499079869	-2.9270103911880465	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_411	Clostridium sp CAG 411	0.004807692307692308	0.003121472211998528	-2.505501417879176	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_413	Clostridium sp CAG 413	0.04326923076923077	0.1081165991902834	-0.9661036066099042	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_433	Clostridium sp CAG 433	0.004807692307692308	0.0069232903938167105	-2.1596247267891946	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_440	Clostridium sp CAG 440	0.038461538461538464	0.017259385351490613	-1.7629495125514132	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_451	Clostridium sp CAG 451	0.004807692307692308	4.2343393448656606e-4	-3.3721899005221228	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_452	Clostridium sp CAG 452	0.02403846153846154	0.02480338976812661	-1.605471452908999	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_492	Clostridium sp CAG 492	0.019230769230769232	2.6694147957305854e-4	-3.5719600487836036	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_505	Clostridium sp CAG 505	0.04807692307692308	0.0030708943687891054	-2.512593722182432	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_508	Clostridium sp CAG 508	0.004807692307692308	0.0010858262789841737	-2.9638398690765273	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_567	Clostridium sp CAG 567	0.038461538461538464	0.09957579683474421	-1.0018418481285403	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_568	Clostridium sp CAG 568	0.004807692307692308	2.0979757085020243e-4	-3.6761343980725427	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_571	Clostridium sp CAG 571	0.009615384615384616	0.01020792050055208	-1.991020178132415	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_58	Clostridium sp CAG 58	0.4519230769230769	0.14757475156422525	-0.8309849963543388	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_594	Clostridium sp CAG 594	0.004807692307692308	0.0016378836952521162	-2.7854518654059763	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_632	Clostridium sp CAG 632	0.004807692307692308	0.021552476996687525	-1.6664826596717446	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_678	Clostridium sp CAG 678	0.004807692307692308	0.013268266470371734	-1.8771530844207927	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_710	Clostridium sp CAG 710	0.004807692307692308	5.904195804195805e-4	-3.2281043011703883	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_75	Clostridium sp CAG 75	0.20673076923076922	0.10964746779536254	-0.959997432683845	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_780	Clostridium sp CAG 780	0.019230769230769232	0.0045763673168936325	-2.339384235639284	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_793	Clostridium sp CAG 793	0.009615384615384616	0.00270859035701141	-2.567096361943654	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_798	Clostridium sp CAG 798	0.009615384615384616	0.0010830401177769598	-2.964954645282166	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_914	Clostridium sp CAG 914	0.014423076923076924	0.004580206109679794	-2.3390201687602663	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_921	Clostridium sp CAG 921	0.004807692307692308	2.8457857931542142e-5	-4.530798836662902	FALSE	FALSE	Other species
+s__Clostridium_sp_CAG_967	Clostridium sp CAG 967	0.004807692307692308	0.026420467427309535	-1.578043065681168	FALSE	FALSE	Other species
+s__Clostridium_sp_D5	Clostridium sp D5	0.11538461538461539	0.02105672064777328	-1.6765886399723697	FALSE	FALSE	Other species
+s__Clostridium_sp_MSTE9	Clostridium sp MSTE9	0.004807692307692308	1.0620905410379095e-4	-3.9697685357134924	FALSE	FALSE	Other species
+s__Clostridium_sp_chh4_2	Clostridium sp chh4 2	0.004807692307692308	3.55391976444608e-5	-4.437240993447877	FALSE	FALSE	Other species
+s__Hungatella_hathewayi	Hungatella hathewayi	0.49038461538461536	0.056938921604711076	-1.2445831351283827	FALSE	FALSE	Other species
+s__Lactonifactor_longoviformis	Lactonifactor longoviformis	0.14903846153846154	0.0042138203901361795	-2.37522092761925	FALSE	FALSE	Other species
+s__Clostridiales_Family_XIII_bacterium	Clostridiales Family XIII bacterium	0.09134615384615384	0.0027008906882591095	-2.5683322254273087	FALSE	FALSE	Other species
+s__Clostridiales_bacterium_S5_A14a	Clostridiales bacterium S5 A14a	0.004807692307692308	2.5682738314317262e-5	-4.573769603024865	FALSE	FALSE	Other species
+s__Eubacterium_brachy	Eubacterium brachy	0.009615384615384616	5.796834744203165e-5	-4.229381042933794	FALSE	FALSE	Other species
+s__Eubacterium_infirmum	Eubacterium infirmum	0.004807692307692308	5.5347810084652194e-5	-4.249122957818982	FALSE	FALSE	Other species
+s__Eubacterium_nodatum	Eubacterium nodatum	0.004807692307692308	3.7644460802355536e-5	-4.412912747938988	FALSE	FALSE	Other species
+s__Eubacterium_sulci	Eubacterium sulci	0.028846153846153848	9.621825542878175e-4	-3.016291392204553	FALSE	FALSE	Other species
+s__Mogibacterium_diversum	Mogibacterium diversum	0.2980769230769231	0.016502234081707767	-1.7824309402582805	FALSE	FALSE	Other species
+s__Mogibacterium_pumilum	Mogibacterium pumilum	0.004807692307692308	2.4917188075082813e-5	-4.586412119688822	FALSE	FALSE	Other species
+s__Mogibacterium_timidum	Mogibacterium timidum	0.038461538461538464	0.0014328781744571218	-2.843487745745319	FALSE	FALSE	Other species
+s__Clostridiales_bacterium_1_7_47FAA	Clostridiales bacterium 1 7 47FAA	0.03365384615384615	0.001072315053367685	-2.9692727795665164	FALSE	FALSE	Other species
+s__Clostridiales_bacterium_CHKCI006	Clostridiales bacterium CHKCI006	0.014423076923076924	7.308281192491718e-4	-3.135590907502958	FALSE	FALSE	Other species
+s__Clostridiales_bacterium_KLE1615	Clostridiales bacterium KLE1615	0.5288461538461539	0.029042995951417003	-1.5369436324532448	FALSE	FALSE	Other species
+s__Intestinimonas_butyriciproducens	Intestinimonas butyriciproducens	0.4375	0.09270971291866029	-1.0328700793113579	FALSE	FALSE	Other species
+s__Lawsonibacter_asaccharolyticus	Lawsonibacter asaccharolyticus	0.5721153846153846	0.05875715495031285	-1.2309318498368265	FALSE	FALSE	Other species
+s__Monoglobus_pectinilyticus	Monoglobus pectinilyticus	0.20192307692307693	0.04508967979389032	-1.3459132171549526	FALSE	FALSE	Other species
+s__Anaerofustis_stercorihominis	Anaerofustis stercorihominis	0.03365384615384615	6.48248067721752e-4	-3.187589334234708	FALSE	FALSE	Other species
+s__Eubacteriaceae_bacterium_CHKCI005	Eubacteriaceae bacterium CHKCI005	0.03365384615384615	9.417408906882591e-4	-3.025607655308379	FALSE	FALSE	Other species
+s__Eubacterium_callanderi	Eubacterium callanderi	0.03365384615384615	0.0027435112256164887	-2.561534988524805	FALSE	FALSE	Other species
+s__Eubacterium_eligens	Eubacterium eligens	0.5913461538461539	0.9361105079131394	-0.02867241580573461	FALSE	FALSE	Other species
+s__Eubacterium_hallii	Eubacterium hallii	0.2548076923076923	0.014294965034965034	-1.8447865226974538	FALSE	FALSE	Other species
+s__Eubacterium_limosum	Eubacterium limosum	0.11057692307692307	0.008826013986013986	-2.054186185291682	FALSE	FALSE	Other species
+s__Eubacterium_ramulus	Eubacterium ramulus	0.4182692307692308	0.17644645564961353	-0.7533845997313273	FALSE	FALSE	Other species
+s__Eubacterium_sp_36_13	Eubacterium sp 36 13	0.16346153846153846	0.0516201030548399	-1.2871727195613882	FALSE	FALSE	Other species
+s__Eubacterium_sp_AF17_7	Eubacterium sp AF17 7	0.14423076923076922	0.002839955833640044	-2.5465355178981524	FALSE	FALSE	Other species
+s__Eubacterium_sp_AM18_10LB_B	Eubacterium sp AM18 10LB B	0.014423076923076924	0.001025852042694148	-2.9884921286233728	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_115	Eubacterium sp CAG 115	0.03365384615384615	0.009884276775855723	-2.005011166457128	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_161	Eubacterium sp CAG 161	0.18269230769230768	0.04421977180714023	-1.354373681733403	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_180	Eubacterium sp CAG 180	0.3173076923076923	1.1016842473316157	0.04205753383319943	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_192	Eubacterium sp CAG 192	0.15384615384615385	0.032132469635627534	-1.4930423786422873	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_251	Eubacterium sp CAG 251	0.14423076923076922	0.13436335296282664	-0.8717159348905643	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_252	Eubacterium sp CAG 252	0.08173076923076923	0.058243687891056314	-1.2347436775946856	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_274	Eubacterium sp CAG 274	0.0673076923076923	0.021475252116304747	-1.6680415063628664	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_38	Eubacterium sp CAG 38	0.4230769230769231	0.2714091718807508	-0.5663738799301558	FALSE	FALSE	Other species
+s__Eubacterium_sp_CAG_581	Eubacterium sp CAG 581	0.004807692307692308	0.004469845417740155	-2.349610345874093	FALSE	FALSE	Other species
+s__Eubacterium_sp_OM08_24	Eubacterium sp OM08 24	0.09615384615384616	0.18295035333087964	-0.7376643735949229	FALSE	FALSE	Other species
+s__Eubacterium_sp_TM05_53	Eubacterium sp TM05 53	0.004807692307692308	3.9988958410011046e-5	-4.387333117607677	FALSE	FALSE	Other species
+s__Eubacterium_ventriosum	Eubacterium ventriosum	0.4423076923076923	0.04882467795362532	-1.3113517177385343	FALSE	FALSE	Other species
+s__Pseudoramibacter_alactolyticus	Pseudoramibacter alactolyticus	0.009615384615384616	0.003271843945528156	-2.485074702058861	FALSE	FALSE	Other species
+s__Anaerostipes_caccae	Anaerostipes caccae	0.1346153846153846	0.01967457121825543	-1.7060726504131065	FALSE	FALSE	Other species
+s__Anaerostipes_hadrus	Anaerostipes hadrus	0.5625	0.3712686124401914	-0.4303105953189711	FALSE	FALSE	Other species
+s__Anaerostipes_sp_992a	Anaerostipes sp 992a	0.004807692307692308	0.011336783216783218	-1.9454718511600853	FALSE	FALSE	Other species
+s__Anaerotignum_lactatifermentans	Anaerotignum lactatifermentans	0.24519230769230768	0.0999148914243651	-1.0003654326044211	FALSE	FALSE	Other species
+s__Blautia_coccoides	Blautia coccoides	0.019230769230769232	1.565587044534413e-4	-3.8025575988900266	FALSE	FALSE	Other species
+s__Blautia_hansenii	Blautia hansenii	0.03365384615384615	0.003897482517482517	-2.4091044090072145	FALSE	FALSE	Other species
+s__Blautia_hydrogenotrophica	Blautia hydrogenotrophica	0.1201923076923077	0.007718432094221568	-2.1124146488116704	FALSE	FALSE	Other species
+s__Blautia_obeum	Blautia obeum	0.7115384615384616	1.2004903754140597	0.07935904434012049	FALSE	FALSE	Other species
+s__Blautia_producta	Blautia producta	0.25	0.054587942583732056	-1.262895318123018	FALSE	FALSE	Other species
+s__Blautia_sp	Blautia sp	0.1971153846153846	0.018777729112992272	-1.7263338027989248	FALSE	FALSE	Other species
+s__Blautia_sp_AF19_10LB	Blautia sp AF19 10LB	0.13942307692307693	0.04906561280824439	-1.3092139214252836	FALSE	FALSE	Other species
+s__Blautia_sp_An249	Blautia sp An249	0.014423076923076924	2.5470371733529626e-4	-3.592262958299548	FALSE	FALSE	Other species
+s__Blautia_sp_CAG_257	Blautia sp CAG 257	0.34134615384615385	0.2929887854251012	-0.5331475202972272	FALSE	FALSE	Other species
+s__Blautia_sp_CAG_52	Blautia sp CAG 52	0.40384615384615385	0.2130920868605079	-0.6714306393849734	FALSE	FALSE	Other species
+s__Blautia_wexlerae	Blautia wexlerae	0.47115384615384615	0.025307673905042325	-1.5967306099113001	FALSE	FALSE	Other species
+s__Ruminococcus_gnavus	Ruminococcus gnavus	0.7788461538461539	2.049197015090173	0.3115839265348704	FALSE	FALSE	Other species
+s__Ruminococcus_torques	Ruminococcus torques	0.42788461538461536	0.9121382517482517	-0.039938855038556084	FALSE	FALSE	Other species
+s__Butyrivibrio_crossotus	Butyrivibrio crossotus	0.02403846153846154	0.03324654766286345	-1.4782403827146726	FALSE	FALSE	Other species
+s__Butyrivibrio_sp_CAG_318	Butyrivibrio sp CAG 318	0.02403846153846154	0.12122554287817446	-0.9164022798112141	FALSE	FALSE	Other species
+s__Cellulosilyticum_lentocellum	Cellulosilyticum lentocellum	0.019230769230769232	6.837835848362164e-4	-3.1644466588164404	FALSE	FALSE	Other species
+s__Coprococcus_catus	Coprococcus catus	0.4182692307692308	0.2693046853146853	-0.5697544780970937	FALSE	FALSE	Other species
+s__Coprococcus_comes	Coprococcus comes	0.35096153846153844	0.19700015090172984	-0.7055312366363236	FALSE	FALSE	Other species
+s__Coprococcus_eutactus	Coprococcus eutactus	0.11538461538461539	0.5284235149061465	-0.2770170426065319	FALSE	FALSE	Other species
+s__Coprococcus_sp_CAG_782	Coprococcus sp CAG 782	0.004807692307692308	0.005386783216783216	-2.268589886900214	FALSE	FALSE	Other species
+s__Dorea_formicigenerans	Dorea formicigenerans	0.6009615384615384	0.3317572800883327	-0.47917822912125896	FALSE	FALSE	Other species
+s__Dorea_longicatena	Dorea longicatena	0.5625	0.2821488995215311	-0.5495201000537038	FALSE	FALSE	Other species
+s__Dorea_sp_CAG_317	Dorea sp CAG 317	0.16826923076923078	0.14523669488406332	-0.8379206525371389	FALSE	FALSE	Other species
+s__Dorea_sp_D27	Dorea sp D27	0.004807692307692308	6.424733161575266e-5	-4.185437244729155	FALSE	FALSE	Other species
+s__Dorea_sp_OM02_2LB	Dorea sp OM02 2LB	0.04807692307692308	9.821383879278617e-4	-3.0073853459692117	FALSE	FALSE	Other species
+s__Eisenbergiella_massiliensis	Eisenbergiella massiliensis	0.3605769230769231	0.1280208943687891	-0.8927157507394721	FALSE	FALSE	Other species
+s__Eisenbergiella_tayi	Eisenbergiella tayi	0.36538461538461536	0.06374528524107471	-1.1955451182870855	FALSE	FALSE	Other species
+s__Faecalicatena_orotica	Faecalicatena orotica	0.019230769230769232	0.0023351232977548765	-2.631504239418601	FALSE	FALSE	Other species
+s__Fusicatenibacter_saccharivorans	Fusicatenibacter saccharivorans	0.7019230769230769	0.8296720721383879	-0.08109300513764553	FALSE	FALSE	Other species
+s__Clostridium_aldenense	Clostridium aldenense	0.3317307692307692	0.017386606551343393	-1.7597601956328985	FALSE	FALSE	Other species
+s__Clostridium_asparagiforme	Clostridium asparagiforme	0.3894230769230769	0.024065182186234817	-1.6185927999185552	FALSE	FALSE	Other species
+s__Clostridium_bolteae	Clostridium bolteae	0.6586538461538461	0.1578204011777696	-0.8018341051620591	FALSE	FALSE	Other species
+s__Clostridium_citroniae	Clostridium citroniae	0.47596153846153844	0.02323751932278248	-1.6337915471264168	FALSE	FALSE	Other species
+s__Clostridium_clostridioforme	Clostridium clostridioforme	0.34134615384615385	0.06399055576002945	-1.1938773311532622	FALSE	FALSE	Other species
+s__Clostridium_hylemonae	Clostridium hylemonae	0.0673076923076923	0.001745921972764078	-2.75772649258706	FALSE	FALSE	Other species
+s__Clostridium_lavalense	Clostridium lavalense	0.28365384615384615	0.01327776959882223	-1.8768421645160291	FALSE	FALSE	Other species
+s__Clostridium_saccharolyticum	Clostridium saccharolyticum	0.08653846153846154	0.00893027972027972	-2.049086308677326	FALSE	FALSE	Other species
+s__Clostridium_scindens	Clostridium scindens	0.47115384615384615	0.216160975340449	-0.6652206996158219	TRUE	FALSE	Candidate BA carrier
+s__Clostridium_symbiosum	Clostridium symbiosum	0.5096153846153846	0.14793863820390135	-0.8299154477284826	FALSE	FALSE	Other species
+s__Lachnoclostridium_sp_An118	Lachnoclostridium sp An118	0.02403846153846154	5.746816341553184e-4	-3.239817625525291	FALSE	FALSE	Other species
+s__Lachnoclostridium_sp_An131	Lachnoclostridium sp An131	0.038461538461538464	0.0013625432462274567	-2.8653310833915078	FALSE	FALSE	Other species
+s__Lachnoclostridium_sp_An138	Lachnoclostridium sp An138	0.028846153846153848	7.275892528524107e-4	-3.1375172391623405	FALSE	FALSE	Other species
+s__Lachnoclostridium_sp_An14	Lachnoclostridium sp An14	0.004807692307692308	0.0015748214942951785	-2.802492980014805	FALSE	FALSE	Other species
+s__Lachnoclostridium_sp_An181	Lachnoclostridium sp An181	0.004807692307692308	3.951048951048951e-5	-4.392432508966005	FALSE	FALSE	Other species
+s__Eubacterium_rectale	Eubacterium rectale	0.4519230769230769	2.0998836032388666	0.3221954292322035	FALSE	TRUE	Butyrate producer
+s__Lachnospiraceae_bacterium_2_1_46FAA	Lachnospiraceae bacterium 2 1 46FAA	0.0625	0.043709043062200956	-1.3594187656524879	FALSE	FALSE	Other species
+s__Lachnospiraceae_bacterium_OF09_33XD	Lachnospiraceae bacterium OF09 33XD	0.5384615384615384	0.04227364372469636	-1.3739200437905497	FALSE	FALSE	Other species
+s__Lachnospiraceae_bacterium_OF09_6	Lachnospiraceae bacterium OF09 6	0.04326923076923077	0.0012081302907618696	-2.917526898882688	FALSE	FALSE	Other species
+s__Lachnospira_pectinoschiza	Lachnospira pectinoschiza	0.1875	0.17148157894736843	-0.7657799937047388	FALSE	FALSE	Other species
+s__Mediterraneibacter_sp_KCTC_15684	Mediterraneibacter sp KCTC 15684	0.07692307692307693	0.0016052778800147221	-2.794179321250564	FALSE	FALSE	Other species
+s__Murimonas_intestini	Murimonas intestini	0.019230769230769232	5.991902834008098e-4	-3.221711039733507	FALSE	FALSE	Other species
+s__Oribacterium_sinus	Oribacterium sinus	0.004807692307692308	2.8505704821494296e-5	-4.530094006633195	FALSE	FALSE	Other species
+s__Robinsoniella_sp_RHS	Robinsoniella sp RHS	0.004807692307692308	3.1486934118513067e-4	-3.5004925254094585	FALSE	FALSE	Other species
+s__Roseburia_faecis	Roseburia faecis	0.49038461538461536	0.31750404122193593	-0.498249374757871	FALSE	FALSE	Other species
+s__Roseburia_hominis	Roseburia hominis	0.6153846153846154	0.2632432756716967	-0.5796410639078109	FALSE	FALSE	Other species
+s__Roseburia_intestinalis	Roseburia intestinalis	0.47115384615384615	0.25922188443135813	-0.5863266611982272	FALSE	TRUE	Butyrate producer
+s__Roseburia_inulinivorans	Roseburia inulinivorans	0.7019230769230769	0.694604033860876	-0.15826207364535524	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_100	Roseburia sp CAG 100	0.08653846153846154	0.03075190651453809	-1.5121138319674843	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_10041_57	Roseburia sp CAG 10041 57	0.0673076923076923	0.004304295178505705	-2.3659970672064965	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_182	Roseburia sp CAG 182	0.009615384615384616	5.040449024659551e-4	-3.2966700079679305	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_303	Roseburia sp CAG 303	0.11057692307692307	0.036367305852042696	-1.4392769292517518	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_309	Roseburia sp CAG 309	0.004807692307692308	4.2476996687523005e-5	-4.361740463828735	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_380	Roseburia sp CAG 380	0.03365384615384615	0.0032830806036069195	-2.4835861922127314	FALSE	FALSE	Other species
+s__Roseburia_sp_CAG_471	Roseburia sp CAG 471	0.2932692307692308	0.03870908722856091	-1.4121758500491672	FALSE	FALSE	Other species
+s__Sellimonas_intestinalis	Sellimonas intestinalis	0.3317307692307692	0.11755828119249172	-0.929743078052715	FALSE	FALSE	Other species
+s__Stomatobaculum_longum	Stomatobaculum longum	0.009615384615384616	6.88295914611704e-5	-4.155960498796422	FALSE	FALSE	Other species
+s__Tyzzerella_nexilis	Tyzzerella nexilis	0.3942307692307692	0.06408646301067354	-1.1932269202129837	FALSE	FALSE	Other species
+s__Tyzzerella_sp	Tyzzerella sp	0.42788461538461536	0.14509514170040486	-0.8383441358772347	FALSE	FALSE	Other species
+s__Oscillibacter_sp_57_20	Oscillibacter sp 57 20	0.39903846153846156	0.1936939160839161	-0.7128817780711684	FALSE	FALSE	Other species
+s__Oscillibacter_sp_CAG_155	Oscillibacter sp CAG 155	0.02403846153846154	6.9516010305484e-4	-3.1572908697613316	FALSE	FALSE	Other species
+s__Oscillibacter_sp_CAG_241	Oscillibacter sp CAG 241	0.42788461538461536	0.248523993375046	-0.6046299291075197	FALSE	FALSE	Other species
+s__Clostridioides_difficile	Clostridioides difficile	0.004807692307692308	3.1998527788001475e-5	-4.481505435510282	FALSE	FALSE	Other species
+s__Intestinibacter_bartlettii	Intestinibacter bartlettii	0.16826923076923078	0.007842197276407803	-2.1055068612390713	FALSE	FALSE	Other species
+s__Peptostreptococcus_anaerobius	Peptostreptococcus anaerobius	0.009615384615384616	8.605447184394553e-5	-4.060208914985852	FALSE	FALSE	Other species
+s__Terrisporobacter_othiniensis	Terrisporobacter othiniensis	0.019230769230769232	0.001511486934118513	-2.820308368387719	FALSE	FALSE	Other species
+s__Agathobaculum_butyriciproducens	Agathobaculum butyriciproducens	0.5913461538461539	0.08808955097534045	-1.0550706736464135	FALSE	FALSE	Other species
+s__Anaerofilum_sp_An201	Anaerofilum sp An201	0.03365384615384615	6.163341921236658e-4	-3.209479668214498	FALSE	FALSE	Other species
+s__Anaeromassilibacillus_sp_An172	Anaeromassilibacillus sp An172	0.004807692307692308	0.0010923813029076188	-2.9612283569246847	FALSE	FALSE	Other species
+s__Anaeromassilibacillus_sp_An250	Anaeromassilibacillus sp An250	0.1875	0.008746937799043062	-2.0580943136120418	FALSE	FALSE	Other species
+s__Anaerotruncus_colihominis	Anaerotruncus colihominis	0.33653846153846156	0.033071523739418476	-1.4805326631364055	FALSE	FALSE	Other species
+s__Anaerotruncus_sp_CAG_390	Anaerotruncus sp CAG 390	0.009615384615384616	0.004445193227824807	-2.352011667153326	FALSE	FALSE	Other species
+s__Anaerotruncus_sp_CAG_528	Anaerotruncus sp CAG 528	0.004807692307692308	0.02347266838424733	-1.6294190350480662	FALSE	FALSE	Other species
+s__Faecalibacterium_prausnitzii	Faecalibacterium prausnitzii	0.8557692307692307	3.457397221199853	0.5387494042197053	FALSE	TRUE	Butyrate producer
+s__Faecalibacterium_sp_CAG_74	Faecalibacterium sp CAG 74	0.17307692307692307	0.2027496025027604	-0.6930378465459783	FALSE	FALSE	Other species
+s__Faecalibacterium_sp_CAG_74_58_120	Faecalibacterium sp CAG 74 58 120	0.14903846153846154	0.019770184026499816	-1.7039673215422866	FALSE	FALSE	Other species
+s__Flavonifractor_plautii	Flavonifractor plautii	0.8365384615384616	0.37160032756716965	-0.42992274313354595	FALSE	FALSE	Other species
+s__Flavonifractor_sp_An10	Flavonifractor sp An10	0.04326923076923077	0.003433824070666176	-2.4640955023003728	FALSE	FALSE	Other species
+s__Flavonifractor_sp_An100	Flavonifractor sp An100	0.02403846153846154	6.213801987486198e-4	-3.2059442330347667	FALSE	FALSE	Other species
+s__Flavonifractor_sp_An82	Flavonifractor sp An82	0.014423076923076924	0.0025294884063305116	-2.5967956481114545	FALSE	FALSE	Other species
+s__Gemmiger_formicilis	Gemmiger formicilis	0.4951923076923077	0.07404264262053736	-1.1305122240211671	FALSE	FALSE	Other species
+s__Gemmiger_sp_An120	Gemmiger sp An120	0.014423076923076924	9.92741994847258e-4	-3.002726356808596	FALSE	FALSE	Other species
+s__Gemmiger_sp_An194	Gemmiger sp An194	0.009615384615384616	9.570592565329407e-4	-3.018607628719576	FALSE	FALSE	Other species
+s__Gemmiger_sp_An50	Gemmiger sp An50	0.009615384615384616	0.0013602171512697829	-2.866072587452442	FALSE	FALSE	Other species
+s__Gemmiger_sp_An87	Gemmiger sp An87	0.014423076923076924	0.0010081486934118513	-2.9960448377566604	FALSE	FALSE	Other species
+s__Harryflintia_acetispora	Harryflintia acetispora	0.15865384615384615	0.007347004048582996	-2.133830613079788	FALSE	FALSE	Other species
+s__Pseudoflavonifractor_capillosus	Pseudoflavonifractor capillosus	0.03365384615384615	0.0013159035701140966	-2.8804460249627333	FALSE	FALSE	Other species
+s__Pseudoflavonifractor_sp_An184	Pseudoflavonifractor sp An184	0.09134615384615384	0.014466775855723224	-1.8395982282333798	FALSE	FALSE	Other species
+s__Clostridium_leptum	Clostridium leptum	0.5961538461538461	0.09269236290025763	-1.0329513614217096	FALSE	FALSE	Other species
+s__Clostridium_methylpentosum	Clostridium methylpentosum	0.07211538461538461	0.0011422745675377253	-2.9418494574028418	FALSE	FALSE	Other species
+s__Eubacterium_siraeum	Eubacterium siraeum	0.3942307692307692	1.2259161280824438	0.0884611128961316	FALSE	FALSE	Other species
+s__Ruminococcaceae_bacterium_D16	Ruminococcaceae bacterium D16	0.08653846153846154	0.004251236658078764	-2.3713825728322866	FALSE	FALSE	Other species
+s__Ruminococcaceae_bacterium_D5	Ruminococcaceae bacterium D5	0.28365384615384615	0.05511997055576003	-1.2586831440884558	FALSE	FALSE	Other species
+s__Ruminococcaceae_bacterium_KLE1738	Ruminococcaceae bacterium KLE1738	0.5961538461538461	0.1991505925653294	-0.7008162162967362	FALSE	FALSE	Other species
+s__Ruminococcus_bicirculans	Ruminococcus bicirculans	0.27884615384615385	0.1058630916451969	-0.9752513245466178	FALSE	FALSE	Other species
+s__Ruminococcus_bromii	Ruminococcus bromii	0.4375	3.3748025358851677	0.528248495459055	FALSE	FALSE	Other species
+s__Ruminococcus_callidus	Ruminococcus callidus	0.10096153846153846	0.013207567169672432	-1.8791442909437364	FALSE	FALSE	Other species
+s__Ruminococcus_champanellensis	Ruminococcus champanellensis	0.009615384615384616	0.008426006624953993	-2.074326664654785	FALSE	FALSE	Other species
+s__Ruminococcus_lactaris	Ruminococcus lactaris	0.1346153846153846	0.1221172027972028	-0.9132195957998501	FALSE	FALSE	Other species
+s__Ruminococcus_sp_37_24	Ruminococcus sp 37 24	0.038461538461538464	0.009451634155318366	-2.024447150252014	FALSE	FALSE	Other species
+s__Ruminococcus_sp_AF31_8BH	Ruminococcus sp AF31 8BH	0.15865384615384615	0.007357004048582996	-2.1332399775436564	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_177	Ruminococcus sp CAG 177	0.2548076923076923	0.4768685057048215	-0.3216004484354066	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_254	Ruminococcus sp CAG 254	0.15384615384615385	0.15066156054471844	-0.8219946559065388	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_330	Ruminococcus sp CAG 330	0.014423076923076924	0.014417813765182187	-1.8410704675241316	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_353	Ruminococcus sp CAG 353	0.004807692307692308	0.0019454913507545087	-2.7107475217315553	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_382	Ruminococcus sp CAG 382	0.004807692307692308	6.819506808980494e-4	-3.165610657646718	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_488	Ruminococcus sp CAG 488	0.004807692307692308	4.134339344865661e-4	-3.382544691108194	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_563	Ruminococcus sp CAG 563	0.004807692307692308	8.711372837688627e-4	-3.059415147073755	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_579	Ruminococcus sp CAG 579	0.004807692307692308	0.03444037173352963	-1.4629195597608078	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_624	Ruminococcus sp CAG 624	0.004807692307692308	0.0014654435038645565	-2.833734663970508	FALSE	FALSE	Other species
+s__Ruminococcus_sp_CAG_724	Ruminococcus sp CAG 724	0.004807692307692308	0.0015126205373573794	-2.8199829882358394	FALSE	FALSE	Other species
+s__Ruthenibacterium_lactatiformans	Ruthenibacterium lactatiformans	0.8701923076923077	0.38650106367316894	-0.4128481828854311	FALSE	FALSE	Other species
+s__Subdoligranulum_sp	Subdoligranulum sp	0.5865384615384616	0.5115055907250644	-0.2911487660630883	FALSE	FALSE	Other species
+s__Subdoligranulum_sp_APC924_74	Subdoligranulum sp APC924 74	0.375	0.045091004784689	-1.3459004555878034	FALSE	FALSE	Other species
+s__Absiella_dolichum	Absiella dolichum	0.014423076923076924	3.538424733161575e-4	-3.4499644023046936	FALSE	FALSE	Other species
+s__Candidatus_Stoquefichus_sp_KLE1796	Candidatus Stoquefichus sp KLE1796	0.014423076923076924	0.0018931726168568274	-2.722580446065358	FALSE	FALSE	Other species
+s__Catenibacterium_mitsuokai	Catenibacterium mitsuokai	0.038461538461538464	0.006982112624217887	-2.1559509535651804	FALSE	FALSE	Other species
+s__Coprobacillus_cateniformis	Coprobacillus cateniformis	0.1971153846153846	0.018833183658446818	-1.7250531989443953	FALSE	FALSE	Other species
+s__Coprobacillus_sp_CAG_605	Coprobacillus sp CAG 605	0.004807692307692308	5.288406330511594e-4	-3.2758547390678023	FALSE	FALSE	Other species
+s__Dielma_fastidiosa	Dielma fastidiosa	0.04807692307692308	0.004730511593669488	-2.3250000914155025	FALSE	FALSE	Other species
+s__Clostridium_innocuum	Clostridium innocuum	0.6009615384615384	0.33592967243283034	-0.4737503407246659	FALSE	FALSE	Other species
+s__Clostridium_spiroforme	Clostridium spiroforme	0.19230769230769232	0.009004677953625322	-2.0454835876267152	FALSE	FALSE	Other species
+s__Erysipelatoclostridium_ramosum	Erysipelatoclostridium ramosum	0.6298076923076923	0.5861838167096062	-0.23196543479665047	FALSE	FALSE	Other species
+s__Erysipelotrichaceae_bacterium_3_1_53	Erysipelotrichaceae bacterium 3 1 53	0.20192307692307693	0.07801432094221568	-1.1078201005496497	FALSE	FALSE	Other species
+s__Faecalicoccus_pleomorphus	Faecalicoccus pleomorphus	0.04326923076923077	0.059865163783584835	-1.2228185704997037	FALSE	FALSE	Other species
+s__Faecalitalea_cylindroides	Faecalitalea cylindroides	0.03365384615384615	0.010486334192123666	-1.979334892434041	FALSE	FALSE	Other species
+s__Holdemanella_biformis	Holdemanella biformis	0.17307692307692307	0.0443085020242915	-1.353503130792527	FALSE	FALSE	Other species
+s__Holdemania_filiformis	Holdemania filiformis	0.22115384615384615	0.009102458594037542	-2.0407935787844287	FALSE	FALSE	Other species
+s__Massiliomicrobiota_timonensis	Massiliomicrobiota timonensis	0.0625	0.0024494258373205743	-2.610758436970911	FALSE	FALSE	Other species
+s__Solobacterium_moorei	Solobacterium moorei	0.019230769230769232	3.500993743099006e-4	-3.4545699444850895	FALSE	FALSE	Other species
+s__Turicibacter_sanguinis	Turicibacter sanguinis	0.03365384615384615	0.0011610231873389768	-2.9347852058244355	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_AF16_15	Firmicutes bacterium AF16 15	0.46153846153846156	0.07528793522267206	-1.1232688448461585	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_AM10_47	Firmicutes bacterium AM10 47	0.14423076923076922	0.023361726168568273	-1.6314764812991152	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_102	Firmicutes bacterium CAG 102	0.1201923076923077	0.0109958005152742	-1.958733653085392	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_103	Firmicutes bacterium CAG 103	0.40865384615384615	0.25783264998159733	-0.5886604033222491	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_110	Firmicutes bacterium CAG 110	0.27403846153846156	0.18684061464850937	-0.7285263882804877	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_114	Firmicutes bacterium CAG 114	0.5769230769230769	0.1246047037173353	-0.904462077770984	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_124	Firmicutes bacterium CAG 124	0.3317307692307692	0.5119515826278984	-0.2907702617911492	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_129	Firmicutes bacterium CAG 129	0.3269230769230769	0.23549872285609127	-0.6280095996269792	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_137	Firmicutes bacterium CAG 137	0.24519230769230768	0.1553664225248436	-0.8086400389513967	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_145	Firmicutes bacterium CAG 145	0.5673076923076923	0.47059185498711814	-0.32735467100450316	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_170	Firmicutes bacterium CAG 170	0.07211538461538461	0.046871604711078395	-1.3290809120608225	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_176	Firmicutes bacterium CAG 176	0.19230769230769232	0.38828295546558705	-0.41085055484855454	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_194	Firmicutes bacterium CAG 194	0.004807692307692308	3.2285609127714394e-5	-4.477743491036644	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_238	Firmicutes bacterium CAG 238	0.03365384615384615	0.0018516451969083547	-2.7322077451597004	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_240	Firmicutes bacterium CAG 240	0.03365384615384615	0.043230114096429885	-1.3642035722457324	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_24053_14	Firmicutes bacterium CAG 24053 14	0.15384615384615385	0.016040747147589254	-1.7947483333563792	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_272	Firmicutes bacterium CAG 272	0.004807692307692308	6.900846521899153e-4	-3.1604687518628105	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_313	Firmicutes bacterium CAG 313	0.019230769230769232	0.005795601766654398	-2.236826535145068	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_321	Firmicutes bacterium CAG 321	0.07692307692307693	0.0195836989326463	-1.7080831002915242	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_41	Firmicutes bacterium CAG 41	0.5721153846153846	0.12462993006993006	-0.9043741640032413	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_424	Firmicutes bacterium CAG 424	0.019230769230769232	0.017602156790577844	-1.7544094427658579	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_466	Firmicutes bacterium CAG 466	0.03365384615384615	0.0015984873021715126	-2.7960192032939934	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_475	Firmicutes bacterium CAG 475	0.004807692307692308	0.0020181229297018773	-2.694837239220818	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_555	Firmicutes bacterium CAG 555	0.004807692307692308	1.1046742730953258e-4	-3.952852022359332	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_56	Firmicutes bacterium CAG 56	0.2548076923076923	0.1355608023555392	-0.8678626656545063	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_631	Firmicutes bacterium CAG 631	0.004807692307692308	0.0027408023555391976	-2.5619638547953745	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_646	Firmicutes bacterium CAG 646	0.009615384615384616	0.013635719543614281	-1.865290091223094	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_65_45_313	Firmicutes bacterium CAG 65 45 313	0.14903846153846154	0.009943246227456754	-2.0024281307560083	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_791	Firmicutes bacterium CAG 791	0.004807692307692308	5.429517850570482e-5	-4.2573127355968525	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_83	Firmicutes bacterium CAG 83	0.6442307692307693	1.1500934008097166	0.060733489108511174	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_882	Firmicutes bacterium CAG 882	0.014423076923076924	0.005798722856091277	-2.236592759013959	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_94	Firmicutes bacterium CAG 94	0.17307692307692307	0.04146921972764078	-1.3822636635448533	FALSE	FALSE	Other species
+s__Firmicutes_bacterium_CAG_95	Firmicutes bacterium CAG 95	0.052884615384615384	0.005421313949208686	-2.2658153405988273	FALSE	FALSE	Other species
+s__Acidaminococcus_fermentans	Acidaminococcus fermentans	0.014423076923076924	0.0012763783584836216	-2.893680445991374	FALSE	FALSE	Other species
+s__Acidaminococcus_intestini	Acidaminococcus intestini	0.09134615384615384	0.06427782848730217	-1.1919320470632748	FALSE	FALSE	Other species
+s__Acidaminococcus_sp_CAG_542	Acidaminococcus sp CAG 542	0.009615384615384616	0.0026460066249539937	-2.5772449717408272	FALSE	FALSE	Other species
+s__Phascolarctobacterium_faecium	Phascolarctobacterium faecium	0.4567307692307692	0.17243933382407067	-0.7633611450746359	FALSE	FALSE	Other species
+s__Phascolarctobacterium_sp_CAG_266	Phascolarctobacterium sp CAG 266	0.009615384615384616	0.007124571218255428	-2.1471803148994466	FALSE	FALSE	Other species
+s__Phascolarctobacterium_succinatutens	Phascolarctobacterium succinatutens	0.27403846153846156	0.2689942031652558	-0.5702554644490214	FALSE	FALSE	Other species
+s__Megamonas_funiformis	Megamonas funiformis	0.04807692307692308	0.005878023555391977	-2.230694799726506	FALSE	FALSE	Other species
+s__Mitsuokella_jalaludinii	Mitsuokella jalaludinii	0.009615384615384616	1.1519322782480678e-4	-3.9348191835121673	FALSE	FALSE	Other species
+s__Mitsuokella_multacida	Mitsuokella multacida	0.03365384615384615	0.011449970555760029	-1.9411577020448345	FALSE	FALSE	Other species
+s__Mitsuokella_sp_oral_taxon_131	Mitsuokella sp oral taxon 131	0.004807692307692308	3.39124033860876e-5	-4.457020253122577	FALSE	FALSE	Other species
+s__Selenomonas_artemidis	Selenomonas artemidis	0.004807692307692308	1.2443871917556127e-4	-3.901568389112968	FALSE	FALSE	Other species
+s__Allisonella_histaminiformans	Allisonella histaminiformans	0.038461538461538464	5.906772175193228e-4	-3.227915152872945	FALSE	FALSE	Other species
+s__Anaeroglobus_geminatus	Anaeroglobus geminatus	0.004807692307692308	3.118513065881487e-5	-4.492344723468766	FALSE	FALSE	Other species
+s__Dialister_invisus	Dialister invisus	0.14903846153846154	0.02571889216047111	-1.5897308566735742	FALSE	FALSE	Other species
+s__Dialister_pneumosintes	Dialister pneumosintes	0.004807692307692308	1.179793890320206e-4	-3.9245282655396747	FALSE	FALSE	Other species
+s__Dialister_sp_CAG_357	Dialister sp CAG 357	0.004807692307692308	0.01655841001104159	-1.780955140589394	FALSE	FALSE	Other species
+s__Dialister_sp_CAG_486	Dialister sp CAG 486	0.014423076923076924	0.004557478836952521	-2.341180057101312	FALSE	FALSE	Other species
+s__Dialister_succinatiphilus	Dialister succinatiphilus	0.03365384615384615	0.020727004048582996	-1.6834425151960504	FALSE	FALSE	Other species
+s__Megasphaera_elsdenii	Megasphaera elsdenii	0.07692307692307693	0.031470636731689365	-1.502080670335684	FALSE	FALSE	Other species
+s__Megasphaera_micronuciformis	Megasphaera micronuciformis	0.038461538461538464	0.0031924475524475523	-2.4957402120783025	FALSE	FALSE	Other species
+s__Megasphaera_sp_DISK_18	Megasphaera sp DISK 18	0.014423076923076924	5.290577843209423e-4	-3.275676783146784	FALSE	FALSE	Other species
+s__Megasphaera_sp_MJR8396C	Megasphaera sp MJR8396C	0.028846153846153848	0.049731751932278245	-1.3033575086757587	FALSE	FALSE	Other species
+s__Veillonellaceae_bacterium	Veillonellaceae bacterium	0.004807692307692308	4.3931910195068094e-4	-3.3562324735415516	FALSE	FALSE	Other species
+s__Veillonella_atypica	Veillonella atypica	0.27403846153846156	0.09445066249539934	-1.024790393420032	FALSE	FALSE	Other species
+s__Veillonella_dispar	Veillonella dispar	0.22115384615384615	0.019205185866764816	-1.7165588725918877	FALSE	FALSE	Other species
+s__Veillonella_infantium	Veillonella infantium	0.0625	0.0020125358851674643	-2.6960406260062215	FALSE	FALSE	Other species
+s__Veillonella_parvula	Veillonella parvula	0.27403846153846156	0.05292913139492087	-1.2762970279052321	FALSE	FALSE	Other species
+s__Veillonella_sp_CAG_933	Veillonella sp CAG 933	0.02403846153846154	0.01642664335664336	-1.784424734228605	FALSE	FALSE	Other species
+s__Veillonella_sp_DORA_A_3_16_22	Veillonella sp DORA A 3 16 22	0.125	0.0039036842105263157	-2.4084140837256074	FALSE	FALSE	Other species
+s__Veillonella_sp_T11011_6	Veillonella sp T11011 6	0.028846153846153848	5.278763341921237e-4	-3.27664586606803	FALSE	FALSE	Other species
+s__Veillonella_tobetsuensis	Veillonella tobetsuensis	0.019230769230769232	3.5670224512329777e-4	-3.4464783339869	FALSE	FALSE	Other species
+s__Parvimonas_micra	Parvimonas micra	0.019230769230769232	4.7694147957305855e-4	-3.320625276304998	FALSE	FALSE	Other species
+s__Parvimonas_sp_KA00067	Parvimonas sp KA00067	0.004807692307692308	3.074052263525948e-4	-3.5108782708387847	FALSE	FALSE	Other species
+s__Peptoniphilus_harei	Peptoniphilus harei	0.004807692307692308	8.367316893632684e-5	-4.072254186232757	FALSE	FALSE	Other species
+s__Cetobacterium_somerae	Cetobacterium somerae	0.004807692307692308	0.0019490798675009203	-2.709947601301778	FALSE	FALSE	Other species
+s__Fusobacterium_mortiferum	Fusobacterium mortiferum	0.052884615384615384	0.014575046006624954	-1.8363602695977637	FALSE	FALSE	Other species
+s__Fusobacterium_sp_CAG_439	Fusobacterium sp CAG 439	0.019230769230769232	0.0013734008097165992	-2.861886597651841	FALSE	FALSE	Other species
+s__Fusobacterium_ulcerans	Fusobacterium ulcerans	0.09615384615384616	0.018653702613176296	-1.7292116699405458	FALSE	FALSE	Other species
+s__Fusobacterium_varium	Fusobacterium varium	0.009615384615384616	1.1739418476260582e-4	-3.926669628588894	FALSE	FALSE	Other species
+s__Lentisphaerae_bacterium	Lentisphaerae bacterium	0.028846153846153848	9.741921236658079e-4	-3.0109098150417366	FALSE	FALSE	Other species
+s__Victivallis_vadensis	Victivallis vadensis	0.03365384615384615	0.0019202097902097902	-2.7164252089249894	FALSE	FALSE	Other species
+s__Victivallales_bacterium_CCUG_44730	Victivallales bacterium CCUG 44730	0.09615384615384616	0.006095616488774384	-2.2149111236672057	FALSE	FALSE	Other species
+s__Acetobacter_sp_CAG_267	Acetobacter sp CAG 267	0.009615384615384616	0.0016466286345233714	-2.7831406689446627	FALSE	FALSE	Other species
+s__Azospirillum_sp_47_25	Azospirillum sp 47 25	0.014423076923076924	0.003845660655134339	-2.414916124611568	FALSE	FALSE	Other species
+s__Azospirillum_sp_CAG_260	Azospirillum sp CAG 260	0.02403846153846154	0.0025781744571218256	-2.5885192808931383	FALSE	FALSE	Other species
+s__Oligella_urethralis	Oligella urethralis	0.004807692307692308	0.0035275966139124036	-2.4523979869688004	FALSE	FALSE	Other species
+s__Comamonas_kerstersii	Comamonas kerstersii	0.004807692307692308	4.136253220463747e-4	-3.3823441781485926	FALSE	FALSE	Other species
+s__Oxalobacter_formigenes	Oxalobacter formigenes	0.028846153846153848	0.0011264409274935592	-2.9479062038053576	FALSE	FALSE	Other species
+s__Mesosutterella_multiformis	Mesosutterella multiformis	0.08173076923076923	0.012116558704453441	-1.9165848676267887	FALSE	FALSE	Other species
+s__Parasutterella_excrementihominis	Parasutterella excrementihominis	0.21153846153846154	0.03133487302171513	-1.5039582012916997	FALSE	FALSE	Other species
+s__Sutterella_parvirubra	Sutterella parvirubra	0.019230769230769232	0.008343783584836216	-2.0785849219122565	FALSE	FALSE	Other species
+s__Sutterella_sp_CAG_351	Sutterella sp CAG 351	0.07211538461538461	0.008836102318733897	-2.0536901165801047	FALSE	FALSE	Other species
+s__Sutterella_sp_CAG_397	Sutterella sp CAG 397	0.004807692307692308	0.001024295178505705	-2.9891510849095946	FALSE	FALSE	Other species
+s__Sutterella_sp_CAG_521	Sutterella sp CAG 521	0.04326923076923077	0.014837891056312108	-1.828598553647273	FALSE	FALSE	Other species
+s__Sutterella_wadsworthensis	Sutterella wadsworthensis	0.3942307692307692	0.16911397497239603	-0.7718179343305361	FALSE	FALSE	Other species
+s__Turicimonas_muris	Turicimonas muris	0.014423076923076924	0.0016035553919764446	-2.794645285726799	FALSE	FALSE	Other species
+s__Bilophila_wadsworthia	Bilophila wadsworthia	0.5769230769230769	0.02964633051159367	-1.5280144050409434	FALSE	FALSE	Other species
+s__Desulfovibrionaceae_bacterium	Desulfovibrionaceae bacterium	0.08173076923076923	0.00494919028340081	-2.305378106633574	FALSE	FALSE	Other species
+s__Desulfovibrio_desulfuricans	Desulfovibrio desulfuricans	0.09134615384615384	0.013114096429885903	-1.88222851187398	FALSE	FALSE	Other species
+s__Desulfovibrio_fairfieldensis	Desulfovibrio fairfieldensis	0.07211538461538461	0.024045576002944425	-1.6189467541712732	FALSE	FALSE	Other species
+s__Desulfovibrio_piger	Desulfovibrio piger	0.12980769230769232	0.05992290761869709	-1.2223998741820203	FALSE	FALSE	Other species
+s__Desulfovibrio_sp_AM18_2	Desulfovibrio sp AM18 2	0.009615384615384616	0.006186676481413324	-2.2084724011798387	FALSE	FALSE	Other species
+s__Campylobacter_concisus	Campylobacter concisus	0.004807692307692308	7.654398233345602e-5	-4.110451899214362	FALSE	FALSE	Other species
+s__Campylobacter_showae	Campylobacter showae	0.004807692307692308	3.5874125874125876e-5	-4.433278266133597	FALSE	FALSE	Other species
+s__Aeromonas_caviae	Aeromonas caviae	0.019230769230769232	0.00794875966139124	-2.099646000816403	FALSE	FALSE	Other species
+s__Succinatimonas_hippei	Succinatimonas hippei	0.004807692307692308	1.9439087228560913e-4	-3.7090957282763197	FALSE	FALSE	Other species
+s__Succinatimonas_sp_CAG_777	Succinatimonas sp CAG 777	0.004807692307692308	7.94965034965035e-4	-3.0991060094674374	FALSE	FALSE	Other species
+s__Phytobacter_ursingii	Phytobacter ursingii	0.004807692307692308	1.0022819285977182e-4	-3.994698516169705	FALSE	FALSE	Other species
+s__Cedecea_davisae	Cedecea davisae	0.004807692307692308	9.592197276407803e-5	-4.013577754750856	FALSE	FALSE	Other species
+s__Citrobacter_amalonaticus	Citrobacter amalonaticus	0.009615384615384616	5.00887007729113e-4	-3.299394046686116	FALSE	FALSE	Other species
+s__Citrobacter_braakii	Citrobacter braakii	0.014423076923076924	0.003992837688627162	-2.3986095890311514	FALSE	FALSE	Other species
+s__Citrobacter_europaeus	Citrobacter europaeus	0.014423076923076924	0.00399857931542142	-2.3979856863218396	FALSE	FALSE	Other species
+s__Citrobacter_farmeri	Citrobacter farmeri	0.009615384615384616	0.0027417004048582994	-2.5618216293706504	FALSE	FALSE	Other species
+s__Citrobacter_freundii	Citrobacter freundii	0.0673076923076923	0.12035453441295546	-0.9195339343898347	FALSE	FALSE	Other species
+s__Citrobacter_koseri	Citrobacter koseri	0.014423076923076924	0.002042263525947736	-2.68967561746727	FALSE	FALSE	Other species
+s__Citrobacter_portucalensis	Citrobacter portucalensis	0.028846153846153848	0.0052752926021347075	-2.2776711282187576	FALSE	FALSE	Other species
+s__Enterobacter_bugandensis	Enterobacter bugandensis	0.004807692307692308	4.8314317261685685e-5	-4.307026975143734	FALSE	FALSE	Other species
+s__Enterobacter_cloacae_complex	Enterobacter cloacae complex	0.08173076923076923	0.07811072138387928	-1.107283791341915	FALSE	FALSE	Other species
+s__Enterobacter_mori	Enterobacter mori	0.004807692307692308	3.936253220463747e-4	-3.4038150506799445	FALSE	FALSE	Other species
+s__Enterobacter_sp_10_1	Enterobacter sp 10 1	0.004807692307692308	2.5156422524843578e-5	-4.582421655759269	FALSE	FALSE	Other species
+s__Escherichia_coli	Escherichia coli	0.6394230769230769	3.5610117372101584	0.5515735270834627	FALSE	FALSE	Other species
+s__Klebsiella_aerogenes	Klebsiella aerogenes	0.02403846153846154	0.0022428634523371364	-2.6490035750900454	FALSE	FALSE	Other species
+s__Klebsiella_michiganensis	Klebsiella michiganensis	0.0673076923076923	0.05494745307324255	-1.260044529468175	FALSE	FALSE	Other species
+s__Klebsiella_oxytoca	Klebsiella oxytoca	0.038461538461538464	0.11767761501656238	-0.9293024515501048	FALSE	FALSE	Other species
+s__Klebsiella_pneumoniae	Klebsiella pneumoniae	0.3942307692307692	2.282077037173353	0.3583304913242201	FALSE	FALSE	Other species
+s__Klebsiella_quasipneumoniae	Klebsiella quasipneumoniae	0.34615384615384615	0.3534538940007361	-0.45166600064068063	FALSE	FALSE	Other species
+s__Klebsiella_variicola	Klebsiella variicola	0.3701923076923077	1.028503886639676	0.01220635945865212	FALSE	FALSE	Other species
+s__Leclercia_adecarboxylata	Leclercia adecarboxylata	0.028846153846153848	0.014245196908354803	-1.8463010572102525	FALSE	FALSE	Other species
+s__Lelliottia_amnigena	Lelliottia amnigena	0.004807692307692308	1.092234081707766e-4	-3.9577261644693404	FALSE	FALSE	Other species
+s__Raoultella_ornithinolytica	Raoultella ornithinolytica	0.07211538461538461	0.027585001840264998	-1.559311239156011	FALSE	FALSE	Other species
+s__Raoultella_planticola	Raoultella planticola	0.028846153846153848	0.0015117997791682003	-2.8202185475593935	FALSE	FALSE	Other species
+s__Raoultella_sp_T31	Raoultella sp T31	0.004807692307692308	1.0998895841001105e-4	-3.9547202242775126	FALSE	FALSE	Other species
+s__Edwardsiella_tarda	Edwardsiella tarda	0.004807692307692308	5.295583364004416e-4	-3.275266857221797	FALSE	FALSE	Other species
+s__Hafnia_paralvei	Hafnia paralvei	0.009615384615384616	5.034707397865292e-4	-3.2971640185604163	FALSE	FALSE	Other species
+s__Morganella_morganii	Morganella morganii	0.014423076923076924	0.0013494884063305116	-2.8695091397907073	FALSE	FALSE	Other species
+s__Proteus_mirabilis	Proteus mirabilis	0.009615384615384616	0.00158748987854251	-2.7990155480430916	FALSE	FALSE	Other species
+s__Serratia_marcescens	Serratia marcescens	0.004807692307692308	9.549171880750829e-4	-3.0195797293973428	FALSE	FALSE	Other species
+s__Haemophilus_parahaemolyticus	Haemophilus parahaemolyticus	0.004807692307692308	7.95104895104895e-5	-4.094147532802991	FALSE	FALSE	Other species
+s__Haemophilus_parainfluenzae	Haemophilus parainfluenzae	0.1875	0.017536076555023924	-1.756042802180928	FALSE	FALSE	Other species
+s__Haemophilus_sp_HMSC71H05	Haemophilus sp HMSC71H05	0.0673076923076923	0.0015415200588884798	-2.8117691797044855	FALSE	FALSE	Other species
+s__Pseudomonas_aeruginosa_group	Pseudomonas aeruginosa group	0.019230769230769232	0.0023102907618697092	-2.636145416557926	FALSE	FALSE	Other species
+s__Proteobacteria_bacterium_CAG_139	Proteobacteria bacterium CAG 139	0.057692307692307696	0.024288384247331617	-1.6145834947204225	FALSE	FALSE	Other species
+s__Proteobacteria_bacterium_CAG_495	Proteobacteria bacterium CAG 495	0.04807692307692308	0.03988481781376518	-1.3991814988023163	FALSE	FALSE	Other species
+s__Brachyspira_sp_CAG_484	Brachyspira sp CAG 484	0.028846153846153848	0.0063448619801251376	-2.197509377858344	FALSE	FALSE	Other species
+s__Brachyspira_sp_CAG_700	Brachyspira sp CAG 700	0.028846153846153848	0.002164861980125138	-2.6643692223089848	FALSE	FALSE	Other species
+s__Cloacibacillus_evryensis	Cloacibacillus evryensis	0.1201923076923077	0.019185226352594772	-1.7170104361767407	FALSE	FALSE	Other species
+s__Cloacibacillus_porcorum	Cloacibacillus porcorum	0.11057692307692307	0.10137797570850202	-0.9940521010233755	FALSE	FALSE	Other species
+s__Pyramidobacter_piscolens	Pyramidobacter piscolens	0.16346153846153846	0.04607168200220832	-1.3365565056796718	FALSE	FALSE	Other species
+s__Pyramidobacter_sp_C12_8	Pyramidobacter sp C12 8	0.014423076923076924	3.777659182922341e-4	-3.4216291061300175	FALSE	FALSE	Other species
+s__Mycoplasma_sp_CAG_776	Mycoplasma sp CAG 776	0.052884615384615384	0.019788873757821127	-1.7035569762057583	FALSE	FALSE	Other species
+s__Akkermansia_muciniphila	Akkermansia muciniphila	0.6538461538461539	1.4262023260949577	0.15418144494522873	FALSE	FALSE	Other species
+s__Blastocystis_hominis	Blastocystis hominis	0.004807692307692308	7.558704453441296e-5	-4.1158446894153915	FALSE	FALSE	Other species

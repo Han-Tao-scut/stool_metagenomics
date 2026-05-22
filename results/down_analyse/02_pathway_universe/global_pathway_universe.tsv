@@ -1,0 +1,89 @@
+feature	pathway_id	pathway_name	n_samples	n_joint_abundance_positive_and_coverage_ge_threshold	prevalence_joint	mean_abundance_cpm	median_abundance_cpm	mean_coverage	median_coverage
+VALSYN-PWY: L-valine biosynthesis	VALSYN-PWY	L-valine biosynthesis	208	208	1.0	608.7668221153847	607.002	0.9999999995283654	1.0
+PWY-1042: glycolysis IV	PWY-1042	glycolysis IV	208	208	1.0	570.390125	563.62	0.9994204214850962	1.0
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	ILEUSYN-PWY	L-isoleucine biosynthesis I (from threonine)	208	208	1.0	537.4621153846153	535.1695	0.9959100308067307	1.0
+PWY-5686: UMP biosynthesis I	PWY-5686	UMP biosynthesis I	208	208	1.0	532.6654471153846	537.9315	0.993995511166346	1.0
+PWY-7790: UMP biosynthesis II	PWY-7790	UMP biosynthesis II	208	208	1.0	532.2643509615384	537.9315	0.9934266471956731	1.0
+PWY-7791: UMP biosynthesis III	PWY-7791	UMP biosynthesis III	208	208	1.0	532.2643509615384	537.9315	0.9934266471956731	1.0
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	PWY-7221	guanosine ribonucleotides de novo biosynthesis	208	208	1.0	519.5060721153847	512.75	0.9984134025947115	1.0
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis	BRANCHED-CHAIN-AA-SYN-PWY	superpathway of branched chain amino acid biosynthesis	208	208	1.0	510.0316923076923	505.0065	0.9955428836283654	1.0
+PWY-6609: adenine and adenosine salvage III	PWY-6609	adenine and adenosine salvage III	208	208	1.0	502.2656875	497.626	0.9999999995447115	1.0
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	PWY-6387	UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	208	208	1.0	493.1262019230769	497.9145	0.9994800577461539	1.0
+PWY-5103: L-isoleucine biosynthesis III	PWY-5103	L-isoleucine biosynthesis III	208	208	1.0	490.11062499999997	488.845	0.9942298156721154	1.0
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	PWY-6122	5-aminoimidazole ribonucleotide biosynthesis II	208	208	1.0	487.07794711538463	487.5315	0.9999905818927884	1.0
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	PWY-6277	superpathway of 5-aminoimidazole ribonucleotide biosynthesis	208	208	1.0	487.07794711538463	487.5315	0.9999905818927884	1.0
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	PEPTIDOGLYCANSYN-PWY	peptidoglycan biosynthesis I (meso-diaminopimelate containing)	208	208	1.0	481.6186875	487.41700000000003	0.9995230893360577	1.0
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate	PWY-6163	chorismate biosynthesis from 3-dehydroquinate	208	208	1.0	475.9443365384616	474.3895	0.9999714225721154	1.0
+ARO-PWY: chorismate biosynthesis I	ARO-PWY	chorismate biosynthesis I	208	208	1.0	474.89082692307693	473.804	0.9999795655173076	1.0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	PWY-6121	5-aminoimidazole ribonucleotide biosynthesis I	208	208	1.0	466.8087884615385	467.77250000000004	0.9999900608033653	1.0
+PWY-7238: sucrose biosynthesis II	PWY-7238	sucrose biosynthesis II	208	207	0.9951923076923077	634.9750865384615	632.0274999999999	0.9930586221701923	1.0
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	PWY-6386	UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	208	207	0.9951923076923077	498.3019663461539	504.426	0.9962970156485577	1.0
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	GLYCOGENSYNTH-PWY	glycogen biosynthesis I (from ADP-D-Glucose)	208	207	0.9951923076923077	491.98787980769225	482.1225	0.9951908641774039	1.0
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	PWY-6385	peptidoglycan biosynthesis III (mycobacteria)	208	207	0.9951923076923077	472.0925625	473.5195	0.99518320688125	1.0
+PWY-5097: L-lysine biosynthesis VI	PWY-5097	L-lysine biosynthesis VI	208	207	0.9951923076923077	438.1689951923077	431.649	0.9926802051115385	1.0
+PWY-3841: folate transformations II (plants)	PWY-3841	folate transformations II (plants)	208	206	0.9903846153846154	452.75073557692303	457.8005	0.9903857075346154	1.0
+PWY-2942: L-lysine biosynthesis III	PWY-2942	L-lysine biosynthesis III	208	206	0.9903846153846154	427.2510240384615	418.82399999999996	0.9924557828658653	1.0
+PWY-5695: inosine 5'-phosphate degradation	PWY-5695	inosine 5'-phosphate degradation	208	206	0.9903846153846154	405.2945961538461	410.01149999999996	0.9874945284129808	1.0
+TRNA-CHARGING-PWY: tRNA charging	TRNA-CHARGING-PWY	tRNA charging	208	205	0.9855769230769231	505.4953942307692	513.4	0.9877806448966346	1.0
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis	COMPLETE-ARO-PWY	superpathway of aromatic amino acid biosynthesis	208	204	0.9807692307692307	443.3481201923077	446.21299999999997	0.978230268210096	1.0
+PWY0-1319: CDP-diacylglycerol biosynthesis II	PWY0-1319	CDP-diacylglycerol biosynthesis II	208	204	0.9807692307692307	385.9994375	386.622	0.9794521164634615	1.0
+PWY-5667: CDP-diacylglycerol biosynthesis I	PWY-5667	CDP-diacylglycerol biosynthesis I	208	204	0.9807692307692307	385.93067788461536	386.622	0.9794521164634615	1.0
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis	DTDPRHAMSYN-PWY	dTDP-&beta;-L-rhamnose biosynthesis	208	203	0.9759615384615384	523.1165192307692	525.065	0.9759590516024038	1.0
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	ARGSYN-PWY	L-arginine biosynthesis I (via L-ornithine)	208	203	0.9759615384615384	446.5150769230769	440.254	0.9762174982961539	1.0
+GLUTORN-PWY: L-ornithine biosynthesis I	GLUTORN-PWY	L-ornithine biosynthesis I	208	203	0.9759615384615384	372.9701009615384	367.49749999999995	0.9732354465043269	1.0
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)	PWY-7953	UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)	208	202	0.9711538461538461	458.78140865384614	461.5245	0.969376814004327	1.0
+PWY-7111: pyruvate fermentation to isobutanol (engineered)	PWY-7111	pyruvate fermentation to isobutanol (engineered)	208	201	0.9663461538461539	472.3880336538462	459.4415	0.960622709316827	1.0
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)	ARGSYNBSUB-PWY	L-arginine biosynthesis II (acetyl cycle)	208	201	0.9663461538461539	448.32074038461536	443.826	0.9677036984653846	1.0
+PWY-6151: S-adenosyl-L-methionine salvage I	PWY-6151	S-adenosyl-L-methionine salvage I	208	201	0.9663461538461539	422.6224134615385	430.3705	0.9671223059490385	1.0
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)	PWY66-429	fatty acid biosynthesis initiation (mitochondria)	208	201	0.9663461538461539	412.1000240384615	407.7435	0.9678448601413462	1.0
+NONMEVIPP-PWY: methylerythritol phosphate pathway I	NONMEVIPP-PWY	methylerythritol phosphate pathway I	208	200	0.9615384615384616	430.4796826923076	415.56600000000003	0.9603788721149039	1.0
+PWY-7977: L-methionine biosynthesis IV	PWY-7977	L-methionine biosynthesis IV	208	199	0.9567307692307693	373.2066394230769	379.73	0.9530962848269231	1.0
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I	NONOXIPENT-PWY	pentose phosphate pathway (non-oxidative branch) I	208	197	0.9471153846153846	371.1852115384615	375.218	0.9336357466625	1.0
+HISTSYN-PWY: L-histidine biosynthesis	HISTSYN-PWY	L-histidine biosynthesis	208	197	0.9471153846153846	370.0852884615384	362.0475	0.9442423905466346	1.0
+PWY-6700: queuosine biosynthesis I (de novo)	PWY-6700	queuosine biosynthesis I (de novo)	208	196	0.9423076923076923	372.39104326923075	368.4935	0.9357089362057693	1.0
+CALVIN-PWY: Calvin-Benson-Bassham cycle	CALVIN-PWY	Calvin-Benson-Bassham cycle	208	195	0.9375	437.0160192307692	440.2265	0.9354833269884615	1.0
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	PWY0-1586	peptidoglycan maturation (meso-diaminopimelate containing)	208	195	0.9375	434.95080288461537	416.014	0.9377330267370193	1.0
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II	PWY-8178	pentose phosphate pathway (non-oxidative branch) II	208	195	0.9375	391.1796009615384	396.03650000000005	0.9278151273192309	1.0
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	COA-PWY	coenzyme A biosynthesis I (prokaryotic)	208	194	0.9326923076923077	366.5874471153847	375.3355	0.9288737399846153	1.0
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)	COA-PWY-1	superpathway of coenzyme A biosynthesis III (mammals)	208	190	0.9134615384615384	386.17996153846155	387.9655	0.9131107872865384	1.0
+1CMET2-PWY: folate transformations III (E. coli)	1CMET2-PWY	folate transformations III (E. coli)	208	190	0.9134615384615384	368.20087019230766	374.2715	0.9089284978788462	1.0
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)	PWY-7851	coenzyme A biosynthesis II (eukaryotic)	208	190	0.9134615384615384	361.3609423076923	364.99850000000004	0.9116512982735578	1.0
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II	PWY-724	superpathway of L-lysine, L-threonine and L-methionine biosynthesis II	208	188	0.9038461538461539	384.9303461538461	381.74649999999997	0.9074799475745193	1.0
+THRESYN-PWY: superpathway of L-threonine biosynthesis	THRESYN-PWY	superpathway of L-threonine biosynthesis	208	188	0.9038461538461539	357.29858653846156	352.9785	0.8944852789389424	1.0
+PWY-6123: inosine-5'-phosphate biosynthesis I	PWY-6123	inosine-5'-phosphate biosynthesis I	208	187	0.8990384615384616	360.2379711538461	355.593	0.8949434285235576	1.0
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	SER-GLYSYN-PWY	superpathway of L-serine and glycine biosynthesis I	208	185	0.8894230769230769	320.66288461538466	312.2615	0.8877575585427885	1.0
+PWY-6124: inosine-5'-phosphate biosynthesis II	PWY-6124	inosine-5'-phosphate biosynthesis II	208	184	0.8846153846153846	343.61802403846156	338.351	0.8845556175139423	1.0
+PWY0-1296: purine ribonucleosides degradation	PWY0-1296	purine ribonucleosides degradation	208	181	0.8701923076923077	393.33763942307695	384.7125	0.860778054733173	1.0
+PWY-7199: pyrimidine deoxyribonucleosides salvage	PWY-7199	pyrimidine deoxyribonucleosides salvage	208	179	0.8605769230769231	305.57444230769227	305.0045	0.8522380450697116	1.0
+ANAGLYCOLYSIS-PWY: glycolysis III (from glucose)	ANAGLYCOLYSIS-PWY	glycolysis III (from glucose)	208	175	0.8413461538461539	458.49587980769223	457.8745	0.8335383713307691	0.99999999975
+PWY-5941: glycogen degradation II	PWY-5941	glycogen degradation II	208	172	0.8269230769230769	511.2815817307692	516.9	0.820524549725	1.0
+PANTO-PWY: phosphopantothenate biosynthesis I	PANTO-PWY	phosphopantothenate biosynthesis I	208	171	0.8221153846153846	283.6688884615385	285.8845	0.8126296518379809	1.0
+PWY-6317: D-galactose degradation I (Leloir pathway)	PWY-6317	D-galactose degradation I (Leloir pathway)	208	157	0.7548076923076923	323.21626442307695	325.121	0.7574203812408654	1.0
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)	PANTOSYN-PWY	superpathway of coenzyme A biosynthesis I (bacteria)	208	152	0.7307692307692307	293.80808653846157	290.4995	0.7246458091067308	0.9999996331500001
+PWY-7663: gondoate biosynthesis (anaerobic)	PWY-7663	gondoate biosynthesis (anaerobic)	208	145	0.6971153846153846	269.02970673076925	263.3455	0.6565717059764423	0.9730448411
+PYRIDNUCSYN-PWY: NAD de novo biosynthesis I (from aspartate)	PYRIDNUCSYN-PWY	NAD de novo biosynthesis I (from aspartate)	208	143	0.6875	279.9750288461538	272.9265	0.6772725290514424	0.9994725928999999
+GLUCOSE1PMETAB-PWY: glucose and glucose-1-phosphate degradation	GLUCOSE1PMETAB-PWY	glucose and glucose-1-phosphate degradation	208	139	0.6682692307692307	215.00397692307692	235.9265	0.6635099964615385	1.0
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis	ASPASN-PWY	superpathway of L-aspartate and L-asparagine biosynthesis	208	134	0.6442307692307693	239.00245192307693	239.20850000000002	0.639563440078846	0.99854773195
+HSERMETANA-PWY: L-methionine biosynthesis III	HSERMETANA-PWY	L-methionine biosynthesis III	208	133	0.6394230769230769	280.4330528846154	280.1495	0.6300166611000001	0.99852629245
+PWY-5100: pyruvate fermentation to acetate and lactate II	PWY-5100	pyruvate fermentation to acetate and lactate II	208	123	0.5913461538461539	268.8942451923077	263.25649999999996	0.5907604905346153	0.9836513249000001
+P41-PWY: pyruvate fermentation to acetate and (S)-lactate I	P41-PWY	pyruvate fermentation to acetate and (S)-lactate I	208	123	0.5913461538461539	267.9985697115385	263.25649999999996	0.5906824200389422	0.9836513249000001
+PWY-6936: seleno-amino acid biosynthesis (plants)	PWY-6936	seleno-amino acid biosynthesis (plants)	208	122	0.5865384615384616	263.5890298076923	265.0275	0.5707579028841346	0.9638033134499999
+PWY-7357: thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)	PWY-7357	thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)	208	120	0.5769230769230769	272.3879548076923	267.82550000000003	0.5613462394149038	0.86386613595
+PWY-3001: superpathway of L-isoleucine biosynthesis I	PWY-3001	superpathway of L-isoleucine biosynthesis I	208	116	0.5576923076923077	382.0616826923077	382.752	0.5509599653471153	0.91389684075
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I	UDPNAGSYN-PWY	UDP-N-acetyl-D-glucosamine biosynthesis I	208	112	0.5384615384615384	303.06649134615384	303.28700000000003	0.5424627223668269	0.92175532375
+PWY-5973: cis-vaccenate biosynthesis	PWY-5973	cis-vaccenate biosynthesis	208	109	0.5240384615384616	270.52884134615385	276.6435	0.4899969664317308	0.7166946195
+PWY-7237: myo-, chiro- and scyllo-inositol degradation	PWY-7237	myo-, chiro- and scyllo-inositol degradation	208	108	0.5192307692307693	177.8773653846154	185.82049999999998	0.50818896031875	0.575667181
+OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli)	OANTIGEN-PWY	O-antigen building blocks biosynthesis (E. coli)	208	105	0.5048076923076923	331.14058653846155	335.246	0.5074225858697116	0.60446421045
+PWY-6703: preQ0 biosynthesis	PWY-6703	preQ0 biosynthesis	208	95	0.4567307692307692	209.87928701923082	206.606	0.469612709501923	0.25930400945
+PWY-6897: thiamine diphosphate salvage II	PWY-6897	thiamine diphosphate salvage II	208	88	0.4230769230769231	225.60656634615387	226.523	0.4108729623932692	0.01589216275
+PWY-6527: stachyose degradation	PWY-6527	stachyose degradation	208	78	0.375	269.70241490384615	263.73249999999996	0.3843867915548077	0.0008593591000000001
+PENTOSE-P-PWY: pentose phosphate pathway	PENTOSE-P-PWY	pentose phosphate pathway	208	65	0.3125	225.40982403846152	221.514	0.30775445025240383	1.5999999999999999e-09
+GLYCOLYSIS: glycolysis I (from glucose 6-phosphate)	GLYCOLYSIS	glycolysis I (from glucose 6-phosphate)	208	63	0.30288461538461536	308.5847403846154	308.85	0.30143569210240384	7.999999999999999e-10
+PWY-5484: glycolysis II (from fructose 6-phosphate)	PWY-5484	glycolysis II (from fructose 6-phosphate)	208	62	0.2980769230769231	286.30399038461536	287.82349999999997	0.29990296663990385	7.999999999999999e-10
+THISYNARA-PWY: superpathway of thiamine diphosphate biosynthesis III (eukaryotes)	THISYNARA-PWY	superpathway of thiamine diphosphate biosynthesis III (eukaryotes)	208	59	0.28365384615384615	190.15006153846156	187.76299999999998	0.29039629245096155	2.45e-09
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)	RIBOSYN2-PWY	flavin biosynthesis I (bacteria and plants)	208	51	0.24519230769230768	229.9170721153846	228.504	0.2430866970466346	1.5e-09
+PWY-7234: inosine-5'-phosphate biosynthesis III	PWY-7234	inosine-5'-phosphate biosynthesis III	208	50	0.2403846153846154	220.49311923076928	210.04149999999998	0.24295319546298078	0.0
+ANAEROFRUCAT-PWY: homolactic fermentation	ANAEROFRUCAT-PWY	homolactic fermentation	208	49	0.23557692307692307	287.5820528846154	284.49699999999996	0.23783610624038462	0.0
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)	PWY-8187	L-arginine degradation XIII (reductive Stickland reaction)	208	45	0.21634615384615385	188.62480865384617	173.30849999999998	0.2200670358730769	0.0
+PWY-6823: molybdopterin biosynthesis	PWY-6823	molybdopterin biosynthesis	208	45	0.21634615384615385	148.56180625	143.28699999999998	0.22583379612307694	0.0
+PWY0-1477: ethanolamine utilization	PWY0-1477	ethanolamine utilization	208	44	0.21153846153846154	150.47138153846151	108.17150000000001	0.21254784512403846	0.0

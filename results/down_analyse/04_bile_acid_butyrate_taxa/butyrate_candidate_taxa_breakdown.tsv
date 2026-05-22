@@ -1,0 +1,7 @@
+candidate_type	taxon	group	n	mean_abundance	median_abundance	detected_fraction	max_abundance
+butyrate	s__Eubacterium_rectale	Elderly	105	3.1525842857142865	0.53249	0.6190476190476191	24.81165
+butyrate	s__Eubacterium_rectale	Centenarian	103	1.0427417475728156	0.0	0.2815533980582524	14.08183
+butyrate	s__Faecalibacterium_prausnitzii	Elderly	105	4.861773619047619	4.43663	0.9238095238095239	18.46819
+butyrate	s__Faecalibacterium_prausnitzii	Centenarian	103	2.0510099029126216	0.79971	0.7864077669902912	11.04369
+butyrate	s__Roseburia_intestinalis	Elderly	105	0.3483225714285714	0.01713	0.6	13.15879
+butyrate	s__Roseburia_intestinalis	Centenarian	103	0.1663334951456311	0.0	0.33980582524271846	2.73043

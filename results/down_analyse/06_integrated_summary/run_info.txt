@@ -1,0 +1,12 @@
+Started: 2026-05-10T21:56:38.963650
+Command: /spaces/stool_metagenomics/protocol/script/08_integrated_summary.py --analysis-root /spaces/stool_metagenomics/results/down_analyse --primary-attr-threshold 0.5
+analysis_root: /spaces/stool_metagenomics/results/down_analyse
+primary_attr_threshold: 0.5
+Finished: 2026-05-10T21:56:39.133508
+N main rows: 208
+N main columns: 45
+Group counts:
+  Elderly: 105
+  Centenarian: 103
+N core metrics modeled: 25
+Primary contribution attr_threshold used: 0.5

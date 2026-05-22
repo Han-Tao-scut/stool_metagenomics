@@ -1,0 +1,10 @@
+Started: 2026-05-10T21:08:13.240034
+Command: /spaces/stool_metagenomics/protocol/script/03_species_simplification.py --metaphlan /spaces/stool_metagenomics/results/joined_tables/merged_metaphlan_species.tsv --qc-manifest /spaces/stool_metagenomics/results/down_analyse/00_manifest_qc/combined_qc_metrics.tsv --outdir /spaces/stool_metagenomics/results/down_analyse --presence-threshold 0 --make-plots
+Presence threshold: 0.0
+Finished: 2026-05-10T21:08:14.232400
+N locked samples: 208
+N species rows: 674
+N samples in species table after matching: 208
+Group counts:
+  Elderly: 105
+  Centenarian: 103

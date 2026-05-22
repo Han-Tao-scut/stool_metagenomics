@@ -1,0 +1,38 @@
+Started: 2026-05-10T21:47:15.047211
+Command: /spaces/stool_metagenomics/protocol/script/06_ba_carrier_butyrate_taxa.py --metaphlan /spaces/stool_metagenomics/results/joined_tables/merged_metaphlan_species.tsv --qc-manifest /spaces/stool_metagenomics/results/down_analyse/00_manifest_qc/combined_qc_metrics.tsv --outdir /spaces/stool_metagenomics/results/down_analyse --pseudocount 1e-6 --presence-threshold 0 --make-plots
+pseudocount: 1e-06
+presence_threshold: 0.0
+Finished: 2026-05-10T21:47:16.192228
+N locked samples: 208
+N species rows after matching: 674
+N BA carrier taxa detected in MetaPhlAn table: 24
+BA carrier taxa:
+  s__Alistipes_finegoldii
+  s__Alistipes_indistinctus
+  s__Alistipes_inops
+  s__Alistipes_obesi
+  s__Alistipes_onderdonkii
+  s__Alistipes_putredinis
+  s__Alistipes_shahii
+  s__Alistipes_sp_58_9_plus
+  s__Alistipes_sp_An66
+  s__Alistipes_sp_CAG_268
+  s__Alistipes_sp_CAG_435
+  s__Alistipes_sp_CAG_514
+  s__Alistipes_timonensis
+  s__Clostridium_scindens
+  s__Eggerthella_lenta
+  s__Odoribacter_laneus
+  s__Odoribacter_sp_CAG_788
+  s__Odoribacter_splanchnicus
+  s__Parabacteroides_distasonis
+  s__Parabacteroides_goldsteinii
+  s__Parabacteroides_gordonii
+  s__Parabacteroides_johnsonii
+  s__Parabacteroides_merdae
+  s__Parabacteroides_sp_CAG_409
+N butyrate-producer taxa detected in MetaPhlAn table: 3
+Butyrate-producer taxa:
+  s__Eubacterium_rectale
+  s__Faecalibacterium_prausnitzii
+  s__Roseburia_intestinalis

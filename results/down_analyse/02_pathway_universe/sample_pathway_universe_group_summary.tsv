@@ -1,0 +1,3 @@
+group	n_samples	mean_n_universe_joint_pass	median_n_universe_joint_pass	mean_fraction_universe_joint_pass	mean_total_universe_abundance_cpm
+Centenarian	103	69.27184466019418	71.0	0.787180052956752	31309.411376699027
+Elderly	105	71.13333333333334	72.0	0.8083333333333333	35771.50989295238

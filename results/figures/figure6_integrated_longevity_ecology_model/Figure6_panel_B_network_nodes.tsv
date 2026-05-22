@@ -1,0 +1,18 @@
+metric	label	module	x	y
+SpeciesRichness	Species
+rich.	species	0.95	3.55
+MeanContributorRichness	Contr.
+rich.	contribution	2.35	4.25
+MeanFRI	FRI	contribution	3.55	4.1
+MeanTopContributorFraction	Top
+contr.	contribution	3.55	2.85
+FunctionalStreamliningScore	Stream.
+score	contribution	2.45	2.55
+BA_Carrier_Balance	BA
+balance	ba	1.25	1.25
+BA_Carrier_TaxonStratifiedGeneFamilyCPMSum	BA GF
+proxy	ba	2.65	0.8
+ButyrateDepletionBalance	Butyrate
+balance	butyrate	4.05	1.25
+IntegratedLongevityEcologyScore	Integrated
+score	integrated	2.55	1.85

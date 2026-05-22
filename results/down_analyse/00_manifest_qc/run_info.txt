@@ -1,0 +1,8 @@
+Started: 2026-05-10T20:27:41.455816
+Command: /spaces/stool_metagenomics/protocol/script/02_build_manifest_qc.py --metadata /spaces/stool_metagenomics/protocol/resource/sample_metadata.tsv --metaphlan /spaces/stool_metagenomics/results/joined_tables/merged_metaphlan_species.tsv --path-unstrat /spaces/stool_metagenomics/results/joined_tables/all_samples_pathabundance_cpm_unstratified.tsv --path-strat /spaces/stool_metagenomics/results/joined_tables/all_samples_pathabundance_cpm_stratified.tsv --path-coverage /spaces/stool_metagenomics/results/joined_tables/all_samples_pathcoverage.tsv --genefamilies /spaces/stool_metagenomics/results/joined_tables/all_samples_genefamilies_cpm.tsv --outdir /spaces/stool_metagenomics/results/reboot_analysis --chunksize 50000
+SciPy available: True
+Finished: 2026-05-10T20:29:12.460797
+Locked samples: 208
+Group counts:
+  Elderly: 105
+  Centenarian: 103

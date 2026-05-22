@@ -1,0 +1,15 @@
+Started: 2026-05-10T21:51:45.405878
+Command: /spaces/stool_metagenomics/protocol/script/07_ba_carrier_genefamily_proxy.py --genefamilies /spaces/stool_metagenomics/results/joined_tables/all_samples_genefamilies_cpm.tsv --qc-manifest /spaces/stool_metagenomics/results/down_analyse/00_manifest_qc/combined_qc_metrics.tsv --outdir /spaces/stool_metagenomics/results/down_analyse --chunksize 50000 --detection-threshold 0 --make-plots
+chunksize: 50000
+detection_threshold: 0.0
+skip_distinct_counts: False
+Finished: 2026-05-10T21:52:38.323124
+N locked samples: 208
+n_chunks_seen: 136
+n_rows_total: 6753518
+n_rows_stratified: 4074907
+n_rows_ba_carrier_matched: 90989
+n_detected_ba_taxa_in_genefamilies: 24
+Candidate BA carrier rule:
+  genera: g__Alistipes, g__Odoribacter, g__Parabacteroides
+  exact species: s__Clostridium_scindens, s__Eggerthella_lenta

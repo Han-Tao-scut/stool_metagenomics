@@ -1,0 +1,11 @@
+metric	label	x	y
+SpeciesRichness	beta = -11.25
+p = 6.51e-04	1.5	199.6
+EffectiveSpeciesNumber	beta = -1.620
+p = 0.149	1.5	52.08213596938488
+Dominance	beta = 0.007
+p = 0.629	1.5	0.7674172108660396
+Top5SpeciesFraction	beta = 0.008
+p = 0.580	1.5	0.9375750699999997
+SpeciesContractionScore	beta = 0.817
+p = 0.090	1.5	13.899219366928671

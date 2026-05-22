@@ -1,0 +1,11 @@
+Started: 2026-05-10T21:27:26.748770
+Command: /spaces/stool_metagenomics/protocol/script/04_build_pathway_universe.py --qc-manifest /spaces/stool_metagenomics/results/down_analyse/00_manifest_qc/combined_qc_metrics.tsv --path-unstrat /spaces/stool_metagenomics/results/joined_tables/all_samples_pathabundance_cpm_unstratified.tsv --path-coverage /spaces/stool_metagenomics/results/joined_tables/all_samples_pathcoverage.tsv --outdir /spaces/stool_metagenomics/results/down_analyse --coverage-threshold 0.5 --abundance-threshold 0 --prevalence-threshold 0.20
+coverage_threshold: 0.5
+abundance_threshold: 0.0
+prevalence_threshold: 0.2
+Finished: 2026-05-10T21:27:27.214638
+N locked samples: 208
+N abundance rows: 523
+N coverage rows: 25615
+N shared features: 523
+N global universe pathways: 88

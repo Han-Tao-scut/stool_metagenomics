@@ -1,0 +1,18 @@
+id	x	y	w	h	fill	label
+gut	0.12	0.78	0.2	0.12	#F3F4F6	Centenarian
+gut microbiome
+rich	0.38	0.86	0.2	0.11	#FDE8E0	Reduced
+species richness
+contrib	0.62	0.86	0.23	0.11	#EFE7F6	Fewer pathway
+contributors
+stream	0.84	0.75	0.24	0.13	#EDE7F6	Concentrated pathway
+contribution architecture
+ba	0.36	0.36	0.24	0.13	#FFF2CC	Candidate BA carrier
+ecology enriched
+gf	0.63	0.36	0.25	0.13	#F7E4B1	Taxon-stratified
+gene-family proxy enriched
+but	0.36	0.15	0.25	0.12	#DDEFEA	Butyrate-producer
+axis depleted
+state	0.73	0.12	0.3	0.14	#2F3542	Globally streamlined,
+selectively reorganized
+ecological state

@@ -1,0 +1,3 @@
+feature	abundance_present	abundance_mean_cpm	abundance_median_cpm	abundance_max_cpm	coverage_present	coverage_mean	coverage_median	coverage_max
+UNINTEGRATED	1	741245.2259615385	755216.5	838974.0	1	1.0	1.0	1.0
+UNMAPPED	1	204551.07548076924	188070.5	544243.0	1	1.0	1.0	1.0

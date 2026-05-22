@@ -1,0 +1,13 @@
+Started: 2026-05-10T21:34:57.137712
+Command: /spaces/stool_metagenomics/protocol/script/05_contribution_architecture.py --qc-manifest /spaces/stool_metagenomics/results/down_analyse/00_manifest_qc/combined_qc_metrics.tsv --global-universe /spaces/stool_metagenomics/results/down_analyse/02_pathway_universe/global_pathway_universe.tsv --path-unstrat /spaces/stool_metagenomics/results/joined_tables/all_samples_pathabundance_cpm_unstratified.tsv --path-strat /spaces/stool_metagenomics/results/joined_tables/all_samples_pathabundance_cpm_stratified.tsv --path-coverage /spaces/stool_metagenomics/results/joined_tables/all_samples_pathcoverage.tsv --outdir /spaces/stool_metagenomics/results/down_analyse --coverage-threshold 0.5 --relative-threshold 0.01 --absolute-threshold-mode p1 --attr-thresholds 0,0.5,0.7 --chunksize 50000
+coverage_threshold: 0.5
+relative_threshold: 0.01
+absolute_threshold_mode: p1
+attr_thresholds: 0,0.5,0.7
+Finished: 2026-05-10T21:35:17.018252
+N locked samples: 208
+N universe pathways: 88
+N nonzero stratified CPM values used for absolute threshold: 379410
+absolute_threshold_value: 0.18531327
+N effective edges: 175849
+N sample-pathway contribution metric rows: 14594
